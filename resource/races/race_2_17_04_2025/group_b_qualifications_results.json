@@ -1,0 +1,69 @@
+{
+  "general_results": [
+    {
+      "rank": 1,
+      "driver": "QUNIO",
+      "best_lap_time": "1:11.775"
+    },
+    {
+      "rank": 2,
+      "driver": "WASEK",
+      "best_lap_time": "1:12.077"
+    },
+    {
+      "rank": 3,
+      "driver": "MARCINBTM",
+      "best_lap_time": "1:12.262"
+    },
+    {
+      "rank": 4,
+      "driver": "CHLEBUS KAMIL",
+      "best_lap_time": "1:12.264"
+    },
+    {
+      "rank": 5,
+      "driver": "WOJT",
+      "best_lap_time": "1:12.434"
+    },
+    {
+      "rank": 6,
+      "driver": "NORMAN POWER",
+      "best_lap_time": "1:12.580"
+    },
+    {
+      "rank": 7,
+      "driver": "FILIP BUCHWALD",
+      "best_lap_time": "1:12.660"
+    },
+    {
+      "rank": 8,
+      "driver": "WATOLA PRZEMYSLAW",
+      "best_lap_time": "1:12.828"
+    },
+    {
+      "rank": 9,
+      "driver": "BLACK MAMBA",
+      "best_lap_time": "1:12.835"
+    },
+    {
+      "rank": 10,
+      "driver": "PAWELTGB",
+      "best_lap_time": "1:12.897"
+    },
+    {
+      "rank": 11,
+      "driver": "GRZECH",
+      "best_lap_time": "1:13.103"
+    },
+    {
+      "rank": 12,
+      "driver": "TIM7",
+      "best_lap_time": "1:13.455"
+    },
+    {
+      "rank": 13,
+      "driver": "NIKODEM OLSZOWSKI",
+      "best_lap_time": "1:13.482"
+    }
+  ]
+}

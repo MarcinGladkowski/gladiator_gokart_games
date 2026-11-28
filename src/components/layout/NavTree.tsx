@@ -54,7 +54,7 @@ export function NavTree({ onNavigate }: { onNavigate?: () => void }) {
   return (
     <nav className="space-y-1 px-2">
       <NavLink to="/total" className={linkClass} onClick={onNavigate}>
-        Total Classification
+        Total Quali Classification
       </NavLink>
       <a
         href={statuteUrl}

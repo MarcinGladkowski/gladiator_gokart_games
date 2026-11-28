@@ -1,0 +1,64 @@
+{
+  "general_results": [
+    {
+      "rank": 1,
+      "driver": "PAWELTGB",
+      "best_lap_time": "1:28.157"
+    },
+    {
+      "rank": 2,
+      "driver": "WILCZU",
+      "best_lap_time": "1:28.319"
+    },
+    {
+      "rank": 3,
+      "driver": "KRZYCHU",
+      "best_lap_time": "1:29.276"
+    },
+    {
+      "rank": 4,
+      "driver": "MAREK BK",
+      "best_lap_time": "1:29.352"
+    },
+    {
+      "rank": 5,
+      "driver": "GRZECH",
+      "best_lap_time": "1:30.318"
+    },
+    {
+      "rank": 6,
+      "driver": "SIZAR",
+      "best_lap_time": "1:30.450"
+    },
+    {
+      "rank": 7,
+      "driver": "TPBODEK",
+      "best_lap_time": "1:31.469"
+    },
+    {
+      "rank": 8,
+      "driver": "BLACK MAMBA",
+      "best_lap_time": "1:32.111"
+    },
+    {
+      "rank": 9,
+      "driver": "KORZEN",
+      "best_lap_time": "1:32.556"
+    },
+    {
+      "rank": 10,
+      "driver": "TIM7",
+      "best_lap_time": "1:37.072"
+    },
+    {
+      "rank": 11,
+      "driver": "WOJT",
+      "best_lap_time": "1:37.097"
+    },
+    {
+      "rank": 12,
+      "driver": "MARCINBTM",
+      "best_lap_time": "1:45.024"
+    }
+  ]
+}

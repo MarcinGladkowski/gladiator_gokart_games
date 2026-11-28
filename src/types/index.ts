@@ -60,6 +60,7 @@ export interface TotalResultScore {
   allResultsCount: number;
   date: IsoDate;
   positionAbsolute: number;
+  included: boolean;
 }
 
 export interface TotalResultEntry {

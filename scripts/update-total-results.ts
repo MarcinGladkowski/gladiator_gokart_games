@@ -8,6 +8,7 @@ const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const RACES_DIR = join(ROOT, 'resource', 'races');
 const TOTAL_RESULTS_FILE = join(ROOT, 'src', 'data', 'total_results.json');
 const DRIVERS_MAPPING_FILE = join(ROOT, 'src', 'data', 'drivers_mapping.json');
+const NUMBER_OF_LATEST_RESULTS_INCLUDED = 8;
 
 type DriversMapping = Record<string, string[]>;
 
@@ -127,7 +128,7 @@ function main() {
           : round4((allResultsCount - positionAbsolute) / (allResultsCount - 1));
       newScores.push({
         driver: normalizeDriverName(entry.driver, driversMapping),
-        score: { value, betterResultsCount, allResultsCount, date: isoDate, positionAbsolute },
+        score: { value, betterResultsCount, allResultsCount, date: isoDate, positionAbsolute, included: true },
       });
     }
 
@@ -168,15 +169,24 @@ function main() {
 
   // Recalculate aggregate fields for every driver
   for (const entry of totalResults) {
-    entry.entriesCount = entry.scores.length;
-    entry.score =
-      entry.scores.length > 0
-        ? round4(
-            entry.scores.reduce((sum, s) => sum + s.value, 0) / entry.scores.length,
-          )
-        : 0;
     // Keep scores sorted most-recent first
     entry.scores.sort((a, b) => b.date.localeCompare(a.date));
+
+    // Find scores to ignore
+    entry.scores.forEach((score, index) => {
+      if (index >= NUMBER_OF_LATEST_RESULTS_INCLUDED) {
+        score.included = false;
+      }
+    });
+    const includedScores = entry.scores.filter(score => score.included);
+
+    entry.entriesCount = includedScores.length;
+    entry.score =
+      includedScores.length > 0
+        ? round4(
+          includedScores.reduce((sum, s) => sum + s.value, 0) / includedScores.length,
+          )
+        : 0;
   }
 
   // Sort by score desc, entriesCount desc as tie-breaker, then reassign positions

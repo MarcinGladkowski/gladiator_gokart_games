@@ -1,6 +1,7 @@
 import { readdirSync, readFileSync, writeFileSync } from 'fs';
 import { join } from 'path';
 import { fileURLToPath } from 'url';
+import knownDrivers from '../src/data/drivers.json';
 import type { TotalResultEntry, TotalResultScore } from '../src/types/index.js';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
@@ -63,7 +64,7 @@ function round4(n: number): number {
 }
 
 function main() {
-  const totalResults: TotalResultEntry[] = JSON.parse(
+  let totalResults: TotalResultEntry[] = JSON.parse(
     readFileSync(TOTAL_RESULTS_FILE, 'utf-8'),
   );
   const driversMapping: DriversMapping = JSON.parse(
@@ -147,6 +148,16 @@ function main() {
     console.log(
       `Added ${isoDate}: ${allResultsCount} drivers across ${qualificationFiles.length} group(s)`,
     );
+    updated = true;
+  }
+
+  // Remove inactive drivers
+  const knownNicknames = knownDrivers.map(d => d.nickname.toUpperCase());
+  const inactiveNicknames = totalResults.map(entry => entry.nickname.toUpperCase())
+    .filter(nickname => !knownNicknames.includes(nickname));
+  if (inactiveNicknames.length) {
+    totalResults = totalResults.filter(entry => !inactiveNicknames.includes(entry.nickname.toUpperCase()));
+    console.log(`Removed inactive drivers: ${inactiveNicknames}`);
     updated = true;
   }
 

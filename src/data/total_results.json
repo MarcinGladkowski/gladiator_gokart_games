@@ -1001,21 +1001,6 @@
   },
   {
     "position": 14,
-    "nickname": "KRZYCHU",
-    "score": 0.6667,
-    "entriesCount": 1,
-    "scores": [
-      {
-        "value": 0.6667,
-        "betterResultsCount": 8,
-        "allResultsCount": 25,
-        "date": "2025-03-13",
-        "positionAbsolute": 9
-      }
-    ]
-  },
-  {
-    "position": 15,
     "nickname": "SLAWEK KAJZAR",
     "score": 0.6658,
     "entriesCount": 15,
@@ -1128,7 +1113,7 @@
     ]
   },
   {
-    "position": 16,
+    "position": 15,
     "nickname": "LUCKY LUKE",
     "score": 0.6253,
     "entriesCount": 5,
@@ -1171,7 +1156,7 @@
     ]
   },
   {
-    "position": 17,
+    "position": 16,
     "nickname": "QUNIO",
     "score": 0.5954,
     "entriesCount": 12,
@@ -1263,7 +1248,7 @@
     ]
   },
   {
-    "position": 18,
+    "position": 17,
     "nickname": "CHLEBEK",
     "score": 0.5657,
     "entriesCount": 7,
@@ -1320,7 +1305,7 @@
     ]
   },
   {
-    "position": 19,
+    "position": 18,
     "nickname": "WILCZU",
     "score": 0.5413,
     "entriesCount": 9,
@@ -1391,7 +1376,7 @@
     ]
   },
   {
-    "position": 20,
+    "position": 19,
     "nickname": "DOBRA PIANA",
     "score": 0.5375,
     "entriesCount": 8,
@@ -1455,7 +1440,7 @@
     ]
   },
   {
-    "position": 21,
+    "position": 20,
     "nickname": "PAWELTGB",
     "score": 0.5238,
     "entriesCount": 14,
@@ -1561,7 +1546,7 @@
     ]
   },
   {
-    "position": 22,
+    "position": 21,
     "nickname": "NORMAN POWER",
     "score": 0.5124,
     "entriesCount": 15,
@@ -1674,7 +1659,7 @@
     ]
   },
   {
-    "position": 23,
+    "position": 22,
     "nickname": "CHLEBUS KAMIL",
     "score": 0.5074,
     "entriesCount": 14,
@@ -1780,7 +1765,7 @@
     ]
   },
   {
-    "position": 24,
+    "position": 23,
     "nickname": "PIOTR 90+",
     "score": 0.5,
     "entriesCount": 4,
@@ -1816,7 +1801,7 @@
     ]
   },
   {
-    "position": 25,
+    "position": 24,
     "nickname": "MARCIN GŁADKOWSKI",
     "score": 0.4674,
     "entriesCount": 12,
@@ -1908,7 +1893,7 @@
     ]
   },
   {
-    "position": 26,
+    "position": 25,
     "nickname": "BODEK",
     "score": 0.4533,
     "entriesCount": 3,
@@ -1937,29 +1922,7 @@
     ]
   },
   {
-    "position": 27,
-    "nickname": "PILSON",
-    "score": 0.4442,
-    "entriesCount": 2,
-    "scores": [
-      {
-        "value": 0.68,
-        "betterResultsCount": 8,
-        "allResultsCount": 26,
-        "date": "2025-10-16",
-        "positionAbsolute": 9
-      },
-      {
-        "value": 0.2083,
-        "betterResultsCount": 19,
-        "allResultsCount": 25,
-        "date": "2025-03-13",
-        "positionAbsolute": 20
-      }
-    ]
-  },
-  {
-    "position": 28,
+    "position": 26,
     "nickname": "KOCZI",
     "score": 0.43,
     "entriesCount": 4,
@@ -1995,7 +1958,7 @@
     ]
   },
   {
-    "position": 29,
+    "position": 27,
     "nickname": "SIZAR",
     "score": 0.425,
     "entriesCount": 3,
@@ -2024,7 +1987,7 @@
     ]
   },
   {
-    "position": 30,
+    "position": 28,
     "nickname": "ZGUD",
     "score": 0.4163,
     "entriesCount": 14,
@@ -2130,7 +2093,7 @@
     ]
   },
   {
-    "position": 31,
+    "position": 29,
     "nickname": "GRZECH",
     "score": 0.3851,
     "entriesCount": 14,
@@ -2236,7 +2199,7 @@
     ]
   },
   {
-    "position": 32,
+    "position": 30,
     "nickname": "HENIEK",
     "score": 0.37,
     "entriesCount": 8,
@@ -2300,7 +2263,7 @@
     ]
   },
   {
-    "position": 33,
+    "position": 31,
     "nickname": "PASEK MARCIN",
     "score": 0.36,
     "entriesCount": 2,
@@ -2322,22 +2285,7 @@
     ]
   },
   {
-    "position": 34,
-    "nickname": "WATOLA PRZEMYSLAW",
-    "score": 0.32,
-    "entriesCount": 1,
-    "scores": [
-      {
-        "value": 0.32,
-        "betterResultsCount": 17,
-        "allResultsCount": 26,
-        "date": "2025-04-17",
-        "positionAbsolute": 18
-      }
-    ]
-  },
-  {
-    "position": 35,
+    "position": 32,
     "nickname": "MAREK BK",
     "score": 0.3145,
     "entriesCount": 10,
@@ -2415,7 +2363,7 @@
     ]
   },
   {
-    "position": 36,
+    "position": 33,
     "nickname": "MLODY93",
     "score": 0.312,
     "entriesCount": 16,
@@ -2535,7 +2483,7 @@
     ]
   },
   {
-    "position": 37,
+    "position": 34,
     "nickname": "BALU",
     "score": 0.2933,
     "entriesCount": 3,
@@ -2564,22 +2512,7 @@
     ]
   },
   {
-    "position": 38,
-    "nickname": "KORZEN",
-    "score": 0.2917,
-    "entriesCount": 1,
-    "scores": [
-      {
-        "value": 0.2917,
-        "betterResultsCount": 17,
-        "allResultsCount": 25,
-        "date": "2025-03-13",
-        "positionAbsolute": 18
-      }
-    ]
-  },
-  {
-    "position": 39,
+    "position": 35,
     "nickname": "WOJT",
     "score": 0.267,
     "entriesCount": 9,
@@ -2650,7 +2583,7 @@
     ]
   },
   {
-    "position": 40,
+    "position": 36,
     "nickname": "LOLOBERCIK",
     "score": 0.2667,
     "entriesCount": 3,
@@ -2679,7 +2612,7 @@
     ]
   },
   {
-    "position": 41,
+    "position": 37,
     "nickname": "JACOSZKOWY",
     "score": 0.26,
     "entriesCount": 2,
@@ -2701,7 +2634,7 @@
     ]
   },
   {
-    "position": 42,
+    "position": 38,
     "nickname": "DAAWIDEK",
     "score": 0.26,
     "entriesCount": 2,
@@ -2723,7 +2656,7 @@
     ]
   },
   {
-    "position": 43,
+    "position": 39,
     "nickname": "WIND",
     "score": 0.26,
     "entriesCount": 2,
@@ -2745,7 +2678,7 @@
     ]
   },
   {
-    "position": 44,
+    "position": 40,
     "nickname": "SEBPAT",
     "score": 0.25,
     "entriesCount": 1,
@@ -2760,50 +2693,7 @@
     ]
   },
   {
-    "position": 45,
-    "nickname": "NIKODEM OLSZOWSKI",
-    "score": 0.24,
-    "entriesCount": 5,
-    "scores": [
-      {
-        "value": 0.28,
-        "betterResultsCount": 18,
-        "allResultsCount": 26,
-        "date": "2025-08-21",
-        "positionAbsolute": 19
-      },
-      {
-        "value": 0.16,
-        "betterResultsCount": 21,
-        "allResultsCount": 26,
-        "date": "2025-07-24",
-        "positionAbsolute": 22
-      },
-      {
-        "value": 0.44,
-        "betterResultsCount": 14,
-        "allResultsCount": 26,
-        "date": "2025-06-12",
-        "positionAbsolute": 15
-      },
-      {
-        "value": 0.32,
-        "betterResultsCount": 17,
-        "allResultsCount": 26,
-        "date": "2025-05-14",
-        "positionAbsolute": 18
-      },
-      {
-        "value": 0,
-        "betterResultsCount": 25,
-        "allResultsCount": 26,
-        "date": "2025-04-17",
-        "positionAbsolute": 26
-      }
-    ]
-  },
-  {
-    "position": 46,
+    "position": 41,
     "nickname": "ADMICH",
     "score": 0.24,
     "entriesCount": 3,
@@ -2832,7 +2722,7 @@
     ]
   },
   {
-    "position": 47,
+    "position": 42,
     "nickname": "WIDUCHKACPER",
     "score": 0.215,
     "entriesCount": 8,
@@ -2896,7 +2786,7 @@
     ]
   },
   {
-    "position": 48,
+    "position": 43,
     "nickname": "MARCINBTM",
     "score": 0.2033,
     "entriesCount": 16,
@@ -3016,7 +2906,7 @@
     ]
   },
   {
-    "position": 49,
+    "position": 44,
     "nickname": "BLACK MAMBA",
     "score": 0.2033,
     "entriesCount": 4,
@@ -3052,7 +2942,7 @@
     ]
   },
   {
-    "position": 50,
+    "position": 45,
     "nickname": "TIM7",
     "score": 0.2004,
     "entriesCount": 14,
@@ -3158,7 +3048,7 @@
     ]
   },
   {
-    "position": 51,
+    "position": 46,
     "nickname": "MALEC_KUBA",
     "score": 0.2,
     "entriesCount": 2,
@@ -3180,7 +3070,7 @@
     ]
   },
   {
-    "position": 52,
+    "position": 47,
     "nickname": "TPBODEK",
     "score": 0.1855,
     "entriesCount": 10,
@@ -3258,7 +3148,7 @@
     ]
   },
   {
-    "position": 53,
+    "position": 48,
     "nickname": "SHEEPEK",
     "score": 0.1733,
     "entriesCount": 3,
@@ -3287,7 +3177,7 @@
     ]
   },
   {
-    "position": 54,
+    "position": 49,
     "nickname": "SSSOII",
     "score": 0.125,
     "entriesCount": 1,
@@ -3302,7 +3192,7 @@
     ]
   },
   {
-    "position": 55,
+    "position": 50,
     "nickname": "KAMINSKI PIOTR",
     "score": 0,
     "entriesCount": 1,
@@ -3317,22 +3207,7 @@
     ]
   },
   {
-    "position": 56,
-    "nickname": "JAKUP",
-    "score": 0,
-    "entriesCount": 1,
-    "scores": [
-      {
-        "value": 0,
-        "betterResultsCount": 25,
-        "allResultsCount": 26,
-        "date": "2025-05-14",
-        "positionAbsolute": 26
-      }
-    ]
-  },
-  {
-    "position": 57,
+    "position": 51,
     "nickname": "WISZCZOR MICHAL",
     "score": 0,
     "entriesCount": 1,
@@ -3342,21 +3217,6 @@
         "betterResultsCount": 25,
         "allResultsCount": 26,
         "date": "2026-09-17",
-        "positionAbsolute": 26
-      }
-    ]
-  },
-  {
-    "position": 58,
-    "nickname": "GLANO",
-    "score": 0,
-    "entriesCount": 1,
-    "scores": [
-      {
-        "value": 0,
-        "betterResultsCount": 25,
-        "allResultsCount": 26,
-        "date": "2025-10-16",
         "positionAbsolute": 26
       }
     ]

@@ -1,5 +1,6 @@
 import { readdirSync, writeFileSync, mkdirSync, existsSync } from 'fs';
 import { join } from 'path';
+import { fileURLToPath } from 'url';
 import { parseResultsJson } from './parse-results-json.js';
 import type { AppData, RaceEvent, Season, Session, SessionType, GroupLetter } from '../src/types/index.js';
 
@@ -15,7 +16,7 @@ const SCHEDULE: Array<{ raceNum: number; isoDate: string }> = [
   { raceNum: 8, isoDate: '2026-10-15' },
 ];
 
-const ROOT = new URL('..', import.meta.url).pathname;
+const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const RACES_DIR = join(ROOT, 'resource', 'races');
 const OUT_DIR = join(ROOT, 'src', 'data');
 const OUT_FILE = join(OUT_DIR, 'results.json');

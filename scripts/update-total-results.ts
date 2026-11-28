@@ -1,8 +1,9 @@
 import { readdirSync, readFileSync, writeFileSync } from 'fs';
 import { join } from 'path';
+import { fileURLToPath } from 'url';
 import type { TotalResultEntry, TotalResultScore } from '../src/types/index.js';
 
-const ROOT = new URL('..', import.meta.url).pathname;
+const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const RACES_DIR = join(ROOT, 'resource', 'races');
 const TOTAL_RESULTS_FILE = join(ROOT, 'src', 'data', 'total_results.json');
 const DRIVERS_MAPPING_FILE = join(ROOT, 'src', 'data', 'drivers_mapping.json');

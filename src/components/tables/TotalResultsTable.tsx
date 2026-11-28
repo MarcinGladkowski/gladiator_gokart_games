@@ -80,7 +80,7 @@ export function TotalResultsTable({ entries }: Props) {
                 className="px-4 py-3 text-right cursor-pointer hover:text-gray-200 select-none"
                 onClick={() => toggleSort('entriesCount')}
               >
-                Races<SortIcon col="entriesCount" />
+                Sessions<SortIcon col="entriesCount" />
               </th>
               {raceDates.map((d) => (
                 <th key={d} className="px-4 py-3 text-right whitespace-nowrap">

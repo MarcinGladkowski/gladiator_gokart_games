@@ -10,14 +10,34 @@ const DRIVERS_MAPPING_FILE = join(ROOT, 'src', 'data', 'drivers_mapping.json');
 
 type DriversMapping = Record<string, string[]>;
 
-interface RaceResultEntry {
+interface QualificationResultEntry {
   rank: number;
   driver: string;
   best_lap_time: string;
 }
 
 interface RaceResultJson {
-  general_results: RaceResultEntry[];
+  general_results: QualificationResultEntry[];
+}
+
+function parseLapTime(time: string) {
+  const match = time.match(/^(?:(\d+):)?(\d{1,2})\.(\d{3})$/);
+
+  if (!match) {
+    throw new Error(`Invalid lap time: ${time}`);
+  }
+
+  const [, minutes = '0', seconds, milliseconds] = match;
+
+  if (Number(seconds) >= 60) {
+    throw new Error(`Invalid lap time: ${time}`);
+  }
+
+  return (
+    Number(minutes) * 60_000 +
+    Number(seconds) * 1_000 +
+    Number(milliseconds)
+  );
 }
 
 function parseDirDate(dirName: string): string | null {
@@ -25,11 +45,6 @@ function parseDirDate(dirName: string): string | null {
   if (!match) return null;
   const [, dd, mm, yyyy] = match;
   return `${yyyy}-${mm}-${dd}`;
-}
-
-function parseGroupLetter(filename: string): string | null {
-  const match = filename.match(/^group_([a-z])_race_results?\.json$/i);
-  return match ? match[1]!.toLowerCase() : null;
 }
 
 function normalizeDriverName(rawName: string, mapping: DriversMapping): string {
@@ -82,43 +97,37 @@ function main() {
     if (datesInTotal.has(isoDate)) continue;
 
     const dirPath = join(RACES_DIR, dirName);
-    const raceFiles = readdirSync(dirPath)
-      .filter((f) => /^group_[a-z]_race_results?\.json$/i.test(f))
+    const qualificationFiles = readdirSync(dirPath)
+      .filter((f) => /^group_[a-z]_qualifications_results?\.json$/i.test(f))
       .sort();
 
-    if (raceFiles.length === 0) continue;
+    if (qualificationFiles.length === 0) continue;
 
-    // Read each group, sort alphabetically by group letter (A first, then B, ...)
-    const groups: Array<{ group: string; entries: RaceResultEntry[] }> = [];
-    for (const file of raceFiles) {
-      const group = parseGroupLetter(file);
-      if (!group) continue;
+    // Read each group, sort by best lap time (merge both groups)
+    const entries: QualificationResultEntry[] = [];
+    for (const file of qualificationFiles) {
       const raw: RaceResultJson = JSON.parse(readFileSync(join(dirPath, file), 'utf-8'));
-      groups.push({ group, entries: raw.general_results });
+      entries.push(...raw.general_results);
     }
-    groups.sort((a, b) => a.group.localeCompare(b.group));
 
-    // Group A occupies absolute positions 1..N_A, Group B N_A+1..N_A+N_B, etc.
-    const allResultsCount = groups.reduce((sum, g) => sum + g.entries.length, 0);
+    const allResultsCount = entries.length;
 
-    let positionOffset = 0;
     const newScores: Array<{ driver: string; score: TotalResultScore }> = [];
 
-    for (const { entries } of groups) {
-      const sorted = [...entries].sort((a, b) => a.rank - b.rank);
-      for (const entry of sorted) {
-        const positionAbsolute = positionOffset + entry.rank;
-        const betterResultsCount = positionAbsolute - 1;
-        const value =
-          allResultsCount === 1
-            ? 1
-            : round4((allResultsCount - positionAbsolute) / (allResultsCount - 1));
-        newScores.push({
-          driver: normalizeDriverName(entry.driver, driversMapping),
-          score: { value, betterResultsCount, allResultsCount, date: isoDate, positionAbsolute },
-        });
-      }
-      positionOffset += entries.length;
+    const sorted = [...entries].sort((a, b) => a.rank - b.rank)
+      .sort((a, b) => parseLapTime(a.best_lap_time) - parseLapTime(b.best_lap_time));
+
+    for (const entry of sorted) {
+      const positionAbsolute = sorted.findIndex(e => e.driver === entry.driver) + 1;
+      const betterResultsCount = positionAbsolute - 1;
+      const value =
+        allResultsCount === 1
+          ? 1
+          : round4((allResultsCount - positionAbsolute) / (allResultsCount - 1));
+      newScores.push({
+        driver: normalizeDriverName(entry.driver, driversMapping),
+        score: { value, betterResultsCount, allResultsCount, date: isoDate, positionAbsolute },
+      });
     }
 
     for (const { driver, score } of newScores) {
@@ -136,7 +145,7 @@ function main() {
     }
 
     console.log(
-      `Added ${isoDate}: ${allResultsCount} drivers across ${groups.length} group(s)`,
+      `Added ${isoDate}: ${allResultsCount} drivers across ${qualificationFiles.length} group(s)`,
     );
     updated = true;
   }

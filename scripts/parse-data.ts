@@ -14,6 +14,15 @@ const SCHEDULE: Array<{ raceNum: number; isoDate: string }> = [
   { raceNum: 6, isoDate: '2026-08-13' },
   { raceNum: 7, isoDate: '2026-09-17' },
   { raceNum: 8, isoDate: '2026-10-15' },
+  // 2027 season (upcoming placeholders)
+  { raceNum: 1, isoDate: '2027-03-18' },
+  { raceNum: 2, isoDate: '2027-04-28' },
+  { raceNum: 3, isoDate: '2027-05-20' },
+  { raceNum: 4, isoDate: '2027-06-17' },
+  { raceNum: 5, isoDate: '2027-07-15' },
+  { raceNum: 6, isoDate: '2027-08-05' },
+  // Round 7 2027: date not yet provided
+  { raceNum: 8, isoDate: '2027-10-07' },
 ];
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));

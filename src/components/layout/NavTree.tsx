@@ -28,6 +28,11 @@ export function NavTree({ onNavigate }: { onNavigate?: () => void }) {
   const seasons = useSeasons()
   const [openSeasons, setOpenSeasons] = useState<Set<number>>(new Set(seasons.map((s) => s.year)))
 
+  // Current season = latest season that still has upcoming races; otherwise the latest season
+  const currentYear =
+    seasons.filter((s) => s.events.some((e) => e.upcoming)).map((s) => s.year).sort((a, b) => b - a)[0]
+    ?? Math.max(...seasons.map((s) => s.year))
+
   const nextRaceDate = seasons
     .flatMap((s) => s.events)
     .filter((e) => e.upcoming)
@@ -66,7 +71,7 @@ export function NavTree({ onNavigate }: { onNavigate?: () => void }) {
       </a>
 
       {[...seasons].reverse().map((season) => {
-        const isCurrent = season.year === 2026
+        const isCurrent = season.year === currentYear
         return (
           <div key={season.year}>
             <button
@@ -81,7 +86,7 @@ export function NavTree({ onNavigate }: { onNavigate?: () => void }) {
               <span>{season.year}</span>
               {isCurrent && (
                 <span className="ml-auto text-xs font-normal px-1.5 py-0.5 rounded bg-red-900/50 text-red-400">
-                  current
+                  {season.events.some((e) => !e.upcoming) ? 'current' : 'upcoming'}
                 </span>
               )}
             </button>

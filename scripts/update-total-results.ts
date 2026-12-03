@@ -22,7 +22,11 @@ interface RaceResultJson {
   general_results: QualificationResultEntry[];
 }
 
-function parseLapTime(time: string) {
+function parseLapTime(time?: string) {
+  if (time == null) {
+    return null;
+  }
+
   const match = time.match(/^(?:(\d+):)?(\d{1,2})\.(\d{3})$/);
 
   if (!match) {
@@ -117,7 +121,7 @@ function main() {
     const newScores: Array<{ driver: string; score: TotalResultScore }> = [];
 
     const sorted = [...entries].sort((a, b) => a.rank - b.rank)
-      .sort((a, b) => parseLapTime(a.best_lap_time) - parseLapTime(b.best_lap_time));
+      .sort((a, b) => (parseLapTime(a.best_lap_time) ?? 0) - (parseLapTime(b.best_lap_time) ?? 0));
 
     for (const entry of sorted) {
       const positionAbsolute = sorted.findIndex(e => e.driver === entry.driver) + 1;

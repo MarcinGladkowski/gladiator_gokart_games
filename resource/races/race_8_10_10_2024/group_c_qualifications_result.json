@@ -1,0 +1,64 @@
+{
+  "general_results": [
+    {
+      "rank": 1,
+      "driver": "NIKODEM OLSZOWSKI",
+      "best_lap_time": "1:28.010"
+    },
+    {
+      "rank": 2,
+      "driver": "KRZYSZTOF SADLOK",
+      "best_lap_time": "1:28.783"
+    },
+    {
+      "rank": 3,
+      "driver": "WIDUCHKACPER",
+      "best_lap_time": "1:28.830"
+    },
+    {
+      "rank": 4,
+      "driver": "SIZAR",
+      "best_lap_time": "1:29.465"
+    },
+    {
+      "rank": 5,
+      "driver": "SZYMON RUCKI",
+      "best_lap_time": "1:29.962"
+    },
+    {
+      "rank": 6,
+      "driver": "JAKUB SIBIK",
+      "best_lap_time": "1:30.374"
+    },
+    {
+      "rank": 7,
+      "driver": "TPBODEK",
+      "best_lap_time": "1:30.413"
+    },
+    {
+      "rank": 8,
+      "driver": "BARTŁOMIEJ WITKOWSKI",
+      "best_lap_time": "1:30.635"
+    },
+    {
+      "rank": 9,
+      "driver": "MAREK BK",
+      "best_lap_time": "1:30.674"
+    },
+    {
+      "rank": 10,
+      "driver": "GRZECH",
+      "best_lap_time": "1:30.835"
+    },
+    {
+      "rank": 11,
+      "driver": "MARCINBTM",
+      "best_lap_time": "1:31.192"
+    },
+    {
+      "rank": 12,
+      "driver": "PAWEŁ ŚWIDER",
+      "best_lap_time": "1:37.569"
+    }
+  ]
+}

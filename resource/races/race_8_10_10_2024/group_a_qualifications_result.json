@@ -1,0 +1,64 @@
+{
+  "general_results": [
+    {
+      "rank": 1,
+      "driver": "NIEMIEC",
+      "best_lap_time": "1:20.739"
+    },
+    {
+      "rank": 2,
+      "driver": "KREWETA",
+      "best_lap_time": "1:20.881"
+    },
+    {
+      "rank": 3,
+      "driver": "HONKI",
+      "best_lap_time": "1:21.262"
+    },
+    {
+      "rank": 4,
+      "driver": "SZLACHTA BARTŁOMIEJ",
+      "best_lap_time": "1:21.289"
+    },
+    {
+      "rank": 5,
+      "driver": "SLAWEK KAJZAR",
+      "best_lap_time": "1:21.357"
+    },
+    {
+      "rank": 6,
+      "driver": "KUBAG",
+      "best_lap_time": "1:21.452"
+    },
+    {
+      "rank": 7,
+      "driver": "KAMINSKI JAKUB",
+      "best_lap_time": "1:21.800"
+    },
+    {
+      "rank": 8,
+      "driver": "TUKAN",
+      "best_lap_time": "1:22.078"
+    },
+    {
+      "rank": 9,
+      "driver": "WIKTOR KALUZA",
+      "best_lap_time": "1:22.536"
+    },
+    {
+      "rank": 10,
+      "driver": "ZGUD",
+      "best_lap_time": "1:23.695"
+    },
+    {
+      "rank": 11,
+      "driver": "KKLAUDEK",
+      "best_lap_time": "1:23.842"
+    },
+    {
+      "rank": 12,
+      "driver": "BIEG KAROL",
+      "best_lap_time": "1:23.890"
+    }
+  ]
+}

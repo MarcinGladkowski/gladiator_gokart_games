@@ -1,0 +1,69 @@
+{
+  "general_results": [
+    {
+      "rank": 1,
+      "driver": "SIMBA",
+      "best_lap_time": "1:12.188"
+    },
+    {
+      "rank": 2,
+      "driver": "BUCHU",
+      "best_lap_time": "1:12.910"
+    },
+    {
+      "rank": 3,
+      "driver": "MAREK BK",
+      "best_lap_time": "1:12.917"
+    },
+    {
+      "rank": 4,
+      "driver": "TPBODEK",
+      "best_lap_time": "1:13.181"
+    },
+    {
+      "rank": 5,
+      "driver": "PASEK MARCIN",
+      "best_lap_time": "1:13.830"
+    },
+    {
+      "rank": 6,
+      "driver": "KUBA SKOCZYNSKI",
+      "best_lap_time": "1:14.015"
+    },
+    {
+      "rank": 7,
+      "driver": "WIND",
+      "best_lap_time": "1:14.575"
+    },
+    {
+      "rank": 8,
+      "driver": "KRATA",
+      "best_lap_time": "1:14.613"
+    },
+    {
+      "rank": 9,
+      "driver": "DOBRA PIANA",
+      "best_lap_time": "1:14.617"
+    },
+    {
+      "rank": 10,
+      "driver": "MBOY",
+      "best_lap_time": "1:14.970"
+    },
+    {
+      "rank": 11,
+      "driver": "TRUSZEK",
+      "best_lap_time": "1:15.304"
+    },
+    {
+      "rank": 12,
+      "driver": "IVAN666",
+      "best_lap_time": "1:16.779"
+    },
+    {
+      "rank": 13,
+      "driver": "PITER_SUPRA",
+      "best_lap_time": "1:18.105"
+    }
+  ]
+}

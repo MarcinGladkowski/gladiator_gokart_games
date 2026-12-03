@@ -86,11 +86,11 @@
         "included": false
       },
       {
-        "value": 0.8,
-        "betterResultsCount": 5,
-        "allResultsCount": 26,
+        "value": 0.8378,
+        "betterResultsCount": 6,
+        "allResultsCount": 38,
         "date": "2025-08-21",
-        "positionAbsolute": 6,
+        "positionAbsolute": 7,
         "included": false
       },
       {
@@ -102,17 +102,17 @@
         "included": false
       },
       {
-        "value": 0.8,
+        "value": 0.8684,
         "betterResultsCount": 5,
-        "allResultsCount": 26,
+        "allResultsCount": 39,
         "date": "2025-05-14",
         "positionAbsolute": 6,
         "included": false
       },
       {
-        "value": 0.84,
+        "value": 0.8919,
         "betterResultsCount": 4,
-        "allResultsCount": 26,
+        "allResultsCount": 38,
         "date": "2025-04-17",
         "positionAbsolute": 5,
         "included": false
@@ -238,11 +238,11 @@
         "included": false
       },
       {
-        "value": 0.48,
-        "betterResultsCount": 13,
-        "allResultsCount": 26,
+        "value": 0.5946,
+        "betterResultsCount": 15,
+        "allResultsCount": 38,
         "date": "2025-08-21",
-        "positionAbsolute": 14,
+        "positionAbsolute": 16,
         "included": false
       },
       {
@@ -262,17 +262,17 @@
         "included": false
       },
       {
-        "value": 0.56,
+        "value": 0.7105,
         "betterResultsCount": 11,
-        "allResultsCount": 26,
+        "allResultsCount": 39,
         "date": "2025-05-14",
         "positionAbsolute": 12,
         "included": false
       },
       {
-        "value": 0.92,
+        "value": 0.9459,
         "betterResultsCount": 2,
-        "allResultsCount": 26,
+        "allResultsCount": 38,
         "date": "2025-04-17",
         "positionAbsolute": 3,
         "included": false
@@ -322,7 +322,7 @@
   {
     "position": 3,
     "nickname": "KUBAG",
-    "score": 0.8077,
+    "score": 0.8093,
     "entriesCount": 8,
     "scores": [
       {
@@ -382,9 +382,9 @@
         "included": true
       },
       {
-        "value": 0.96,
+        "value": 0.973,
         "betterResultsCount": 1,
-        "allResultsCount": 26,
+        "allResultsCount": 38,
         "date": "2025-08-21",
         "positionAbsolute": 2,
         "included": true
@@ -526,11 +526,11 @@
         "included": false
       },
       {
-        "value": 0.56,
-        "betterResultsCount": 11,
-        "allResultsCount": 26,
+        "value": 0.6486,
+        "betterResultsCount": 13,
+        "allResultsCount": 38,
         "date": "2025-08-21",
-        "positionAbsolute": 12,
+        "positionAbsolute": 14,
         "included": false
       },
       {
@@ -550,17 +550,17 @@
         "included": false
       },
       {
-        "value": 0.84,
+        "value": 0.8947,
         "betterResultsCount": 4,
-        "allResultsCount": 26,
+        "allResultsCount": 39,
         "date": "2025-05-14",
         "positionAbsolute": 5,
         "included": false
       },
       {
-        "value": 0.96,
+        "value": 0.973,
         "betterResultsCount": 1,
-        "allResultsCount": 26,
+        "allResultsCount": 38,
         "date": "2025-04-17",
         "positionAbsolute": 2,
         "included": false
@@ -670,11 +670,11 @@
         "included": false
       },
       {
-        "value": 0.04,
-        "betterResultsCount": 24,
-        "allResultsCount": 26,
+        "value": 0.1622,
+        "betterResultsCount": 31,
+        "allResultsCount": 38,
         "date": "2025-08-21",
-        "positionAbsolute": 25,
+        "positionAbsolute": 32,
         "included": false
       },
       {
@@ -686,9 +686,9 @@
         "included": false
       },
       {
-        "value": 0.76,
+        "value": 0.8421,
         "betterResultsCount": 6,
-        "allResultsCount": 26,
+        "allResultsCount": 39,
         "date": "2025-05-14",
         "positionAbsolute": 7,
         "included": false
@@ -696,7 +696,7 @@
       {
         "value": 1,
         "betterResultsCount": 0,
-        "allResultsCount": 26,
+        "allResultsCount": 38,
         "date": "2025-04-17",
         "positionAbsolute": 1,
         "included": false
@@ -753,6 +753,174 @@
   },
   {
     "position": 7,
+    "nickname": "HONKI",
+    "score": 0.7552,
+    "entriesCount": 8,
+    "scores": [
+      {
+        "value": 0.75,
+        "betterResultsCount": 6,
+        "allResultsCount": 25,
+        "date": "2026-07-16",
+        "positionAbsolute": 7,
+        "included": true
+      },
+      {
+        "value": 0.92,
+        "betterResultsCount": 2,
+        "allResultsCount": 26,
+        "date": "2026-04-23",
+        "positionAbsolute": 3,
+        "included": true
+      },
+      {
+        "value": 0.56,
+        "betterResultsCount": 11,
+        "allResultsCount": 26,
+        "date": "2025-09-11",
+        "positionAbsolute": 12,
+        "included": true
+      },
+      {
+        "value": 0.9189,
+        "betterResultsCount": 3,
+        "allResultsCount": 38,
+        "date": "2025-08-21",
+        "positionAbsolute": 4,
+        "included": true
+      },
+      {
+        "value": 0.84,
+        "betterResultsCount": 4,
+        "allResultsCount": 26,
+        "date": "2025-07-24",
+        "positionAbsolute": 5,
+        "included": true
+      },
+      {
+        "value": 1,
+        "betterResultsCount": 0,
+        "allResultsCount": 26,
+        "date": "2025-06-12",
+        "positionAbsolute": 1,
+        "included": true
+      },
+      {
+        "value": 0.4054,
+        "betterResultsCount": 22,
+        "allResultsCount": 38,
+        "date": "2025-04-17",
+        "positionAbsolute": 23,
+        "included": true
+      },
+      {
+        "value": 0.6471,
+        "betterResultsCount": 12,
+        "allResultsCount": 35,
+        "date": "2024-10-10",
+        "positionAbsolute": 13,
+        "included": true
+      },
+      {
+        "value": 0.84,
+        "betterResultsCount": 4,
+        "allResultsCount": 26,
+        "date": "2024-09-19",
+        "positionAbsolute": 5,
+        "included": false
+      },
+      {
+        "value": 0.92,
+        "betterResultsCount": 2,
+        "allResultsCount": 26,
+        "date": "2024-08-22",
+        "positionAbsolute": 3,
+        "included": false
+      },
+      {
+        "value": 0.7714,
+        "betterResultsCount": 8,
+        "allResultsCount": 36,
+        "date": "2024-07-11",
+        "positionAbsolute": 9,
+        "included": false
+      }
+    ]
+  },
+  {
+    "position": 8,
+    "nickname": "WASEK",
+    "score": 0.755,
+    "entriesCount": 8,
+    "scores": [
+      {
+        "value": 0.92,
+        "betterResultsCount": 2,
+        "allResultsCount": 26,
+        "date": "2026-06-18",
+        "positionAbsolute": 3,
+        "included": true
+      },
+      {
+        "value": 0.48,
+        "betterResultsCount": 13,
+        "allResultsCount": 26,
+        "date": "2026-04-23",
+        "positionAbsolute": 14,
+        "included": true
+      },
+      {
+        "value": 0.32,
+        "betterResultsCount": 17,
+        "allResultsCount": 26,
+        "date": "2025-09-11",
+        "positionAbsolute": 18,
+        "included": true
+      },
+      {
+        "value": 0.88,
+        "betterResultsCount": 3,
+        "allResultsCount": 26,
+        "date": "2025-07-24",
+        "positionAbsolute": 4,
+        "included": true
+      },
+      {
+        "value": 0.9474,
+        "betterResultsCount": 2,
+        "allResultsCount": 39,
+        "date": "2025-05-14",
+        "positionAbsolute": 3,
+        "included": true
+      },
+      {
+        "value": 0.8649,
+        "betterResultsCount": 5,
+        "allResultsCount": 38,
+        "date": "2025-04-17",
+        "positionAbsolute": 6,
+        "included": true
+      },
+      {
+        "value": 0.9706,
+        "betterResultsCount": 1,
+        "allResultsCount": 35,
+        "date": "2024-10-10",
+        "positionAbsolute": 2,
+        "included": true
+      },
+      {
+        "value": 0.6571,
+        "betterResultsCount": 12,
+        "allResultsCount": 36,
+        "date": "2024-07-11",
+        "positionAbsolute": 13,
+        "included": true
+      }
+    ]
+  },
+  {
+    "position": 9,
     "nickname": "FILIP BUCHWALD",
     "score": 0.7442,
     "entriesCount": 8,
@@ -830,19 +998,19 @@
         "included": false
       },
       {
-        "value": 0.6,
+        "value": 0.7368,
         "betterResultsCount": 10,
-        "allResultsCount": 26,
+        "allResultsCount": 39,
         "date": "2025-05-14",
         "positionAbsolute": 11,
         "included": false
       },
       {
-        "value": 0.36,
-        "betterResultsCount": 16,
-        "allResultsCount": 26,
+        "value": 0.4865,
+        "betterResultsCount": 19,
+        "allResultsCount": 38,
         "date": "2025-04-17",
-        "positionAbsolute": 17,
+        "positionAbsolute": 20,
         "included": false
       },
       {
@@ -864,191 +1032,7 @@
     ]
   },
   {
-    "position": 8,
-    "nickname": "WASEK",
-    "score": 0.7435,
-    "entriesCount": 8,
-    "scores": [
-      {
-        "value": 0.92,
-        "betterResultsCount": 2,
-        "allResultsCount": 26,
-        "date": "2026-06-18",
-        "positionAbsolute": 3,
-        "included": true
-      },
-      {
-        "value": 0.48,
-        "betterResultsCount": 13,
-        "allResultsCount": 26,
-        "date": "2026-04-23",
-        "positionAbsolute": 14,
-        "included": true
-      },
-      {
-        "value": 0.32,
-        "betterResultsCount": 17,
-        "allResultsCount": 26,
-        "date": "2025-09-11",
-        "positionAbsolute": 18,
-        "included": true
-      },
-      {
-        "value": 0.88,
-        "betterResultsCount": 3,
-        "allResultsCount": 26,
-        "date": "2025-07-24",
-        "positionAbsolute": 4,
-        "included": true
-      },
-      {
-        "value": 0.92,
-        "betterResultsCount": 2,
-        "allResultsCount": 26,
-        "date": "2025-05-14",
-        "positionAbsolute": 3,
-        "included": true
-      },
-      {
-        "value": 0.8,
-        "betterResultsCount": 5,
-        "allResultsCount": 26,
-        "date": "2025-04-17",
-        "positionAbsolute": 6,
-        "included": true
-      },
-      {
-        "value": 0.9706,
-        "betterResultsCount": 1,
-        "allResultsCount": 35,
-        "date": "2024-10-10",
-        "positionAbsolute": 2,
-        "included": true
-      },
-      {
-        "value": 0.6571,
-        "betterResultsCount": 12,
-        "allResultsCount": 36,
-        "date": "2024-07-11",
-        "positionAbsolute": 13,
-        "included": true
-      }
-    ]
-  },
-  {
-    "position": 9,
-    "nickname": "HONKI",
-    "score": 0.7296,
-    "entriesCount": 8,
-    "scores": [
-      {
-        "value": 0.75,
-        "betterResultsCount": 6,
-        "allResultsCount": 25,
-        "date": "2026-07-16",
-        "positionAbsolute": 7,
-        "included": true
-      },
-      {
-        "value": 0.92,
-        "betterResultsCount": 2,
-        "allResultsCount": 26,
-        "date": "2026-04-23",
-        "positionAbsolute": 3,
-        "included": true
-      },
-      {
-        "value": 0.56,
-        "betterResultsCount": 11,
-        "allResultsCount": 26,
-        "date": "2025-09-11",
-        "positionAbsolute": 12,
-        "included": true
-      },
-      {
-        "value": 0.88,
-        "betterResultsCount": 3,
-        "allResultsCount": 26,
-        "date": "2025-08-21",
-        "positionAbsolute": 4,
-        "included": true
-      },
-      {
-        "value": 0.84,
-        "betterResultsCount": 4,
-        "allResultsCount": 26,
-        "date": "2025-07-24",
-        "positionAbsolute": 5,
-        "included": true
-      },
-      {
-        "value": 1,
-        "betterResultsCount": 0,
-        "allResultsCount": 26,
-        "date": "2025-06-12",
-        "positionAbsolute": 1,
-        "included": true
-      },
-      {
-        "value": 0.24,
-        "betterResultsCount": 19,
-        "allResultsCount": 26,
-        "date": "2025-04-17",
-        "positionAbsolute": 20,
-        "included": true
-      },
-      {
-        "value": 0.6471,
-        "betterResultsCount": 12,
-        "allResultsCount": 35,
-        "date": "2024-10-10",
-        "positionAbsolute": 13,
-        "included": true
-      },
-      {
-        "value": 0.84,
-        "betterResultsCount": 4,
-        "allResultsCount": 26,
-        "date": "2024-09-19",
-        "positionAbsolute": 5,
-        "included": false
-      },
-      {
-        "value": 0.92,
-        "betterResultsCount": 2,
-        "allResultsCount": 26,
-        "date": "2024-08-22",
-        "positionAbsolute": 3,
-        "included": false
-      },
-      {
-        "value": 0.7714,
-        "betterResultsCount": 8,
-        "allResultsCount": 36,
-        "date": "2024-07-11",
-        "positionAbsolute": 9,
-        "included": false
-      }
-    ]
-  },
-  {
     "position": 10,
-    "nickname": "KRATA",
-    "score": 0.72,
-    "entriesCount": 1,
-    "scores": [
-      {
-        "value": 0.72,
-        "betterResultsCount": 7,
-        "allResultsCount": 26,
-        "date": "2025-09-11",
-        "positionAbsolute": 8,
-        "included": true
-      }
-    ]
-  },
-  {
-    "position": 11,
     "nickname": "KAMINSKI JAKUB",
     "score": 0.71,
     "entriesCount": 8,
@@ -1118,11 +1102,11 @@
         "included": true
       },
       {
-        "value": 0.52,
-        "betterResultsCount": 12,
-        "allResultsCount": 26,
+        "value": 0.6216,
+        "betterResultsCount": 14,
+        "allResultsCount": 38,
         "date": "2025-08-21",
-        "positionAbsolute": 13,
+        "positionAbsolute": 15,
         "included": false
       },
       {
@@ -1142,19 +1126,19 @@
         "included": false
       },
       {
-        "value": 0.68,
+        "value": 0.7895,
         "betterResultsCount": 8,
-        "allResultsCount": 26,
+        "allResultsCount": 39,
         "date": "2025-05-14",
         "positionAbsolute": 9,
         "included": false
       },
       {
-        "value": 0.6,
-        "betterResultsCount": 10,
-        "allResultsCount": 26,
+        "value": 0.6757,
+        "betterResultsCount": 12,
+        "allResultsCount": 38,
         "date": "2025-04-17",
-        "positionAbsolute": 11,
+        "positionAbsolute": 13,
         "included": false
       },
       {
@@ -1188,6 +1172,46 @@
         "date": "2024-08-22",
         "positionAbsolute": 14,
         "included": false
+      }
+    ]
+  },
+  {
+    "position": 11,
+    "nickname": "SEBA01",
+    "score": 0.706,
+    "entriesCount": 4,
+    "scores": [
+      {
+        "value": 0.24,
+        "betterResultsCount": 19,
+        "allResultsCount": 26,
+        "date": "2026-08-13",
+        "positionAbsolute": 20,
+        "included": true
+      },
+      {
+        "value": 0.96,
+        "betterResultsCount": 1,
+        "allResultsCount": 26,
+        "date": "2025-10-16",
+        "positionAbsolute": 2,
+        "included": true
+      },
+      {
+        "value": 0.84,
+        "betterResultsCount": 4,
+        "allResultsCount": 26,
+        "date": "2025-09-11",
+        "positionAbsolute": 5,
+        "included": true
+      },
+      {
+        "value": 0.7838,
+        "betterResultsCount": 8,
+        "allResultsCount": 38,
+        "date": "2025-08-21",
+        "positionAbsolute": 9,
+        "included": true
       }
     ]
   },
@@ -1278,9 +1302,9 @@
         "included": false
       },
       {
-        "value": 0.92,
+        "value": 0.9459,
         "betterResultsCount": 2,
-        "allResultsCount": 26,
+        "allResultsCount": 38,
         "date": "2025-08-21",
         "positionAbsolute": 3,
         "included": false
@@ -1302,19 +1326,19 @@
         "included": false
       },
       {
-        "value": 0.88,
+        "value": 0.9211,
         "betterResultsCount": 3,
-        "allResultsCount": 26,
+        "allResultsCount": 39,
         "date": "2025-05-14",
         "positionAbsolute": 4,
         "included": false
       },
       {
-        "value": 0.48,
-        "betterResultsCount": 13,
-        "allResultsCount": 26,
+        "value": 0.5946,
+        "betterResultsCount": 15,
+        "allResultsCount": 38,
         "date": "2025-04-17",
-        "positionAbsolute": 14,
+        "positionAbsolute": 16,
         "included": false
       },
       {
@@ -1361,38 +1385,6 @@
   },
   {
     "position": 13,
-    "nickname": "SEBA01",
-    "score": 0.68,
-    "entriesCount": 3,
-    "scores": [
-      {
-        "value": 0.24,
-        "betterResultsCount": 19,
-        "allResultsCount": 26,
-        "date": "2026-08-13",
-        "positionAbsolute": 20,
-        "included": true
-      },
-      {
-        "value": 0.96,
-        "betterResultsCount": 1,
-        "allResultsCount": 26,
-        "date": "2025-10-16",
-        "positionAbsolute": 2,
-        "included": true
-      },
-      {
-        "value": 0.84,
-        "betterResultsCount": 4,
-        "allResultsCount": 26,
-        "date": "2025-09-11",
-        "positionAbsolute": 5,
-        "included": true
-      }
-    ]
-  },
-  {
-    "position": 14,
     "nickname": "SLAWEK KAJZAR",
     "score": 0.644,
     "entriesCount": 8,
@@ -1478,11 +1470,11 @@
         "included": false
       },
       {
-        "value": 0.64,
-        "betterResultsCount": 9,
-        "allResultsCount": 26,
+        "value": 0.7027,
+        "betterResultsCount": 11,
+        "allResultsCount": 38,
         "date": "2025-08-21",
-        "positionAbsolute": 10,
+        "positionAbsolute": 12,
         "included": false
       },
       {
@@ -1494,19 +1486,19 @@
         "included": false
       },
       {
-        "value": 0.48,
+        "value": 0.6579,
         "betterResultsCount": 13,
-        "allResultsCount": 26,
+        "allResultsCount": 39,
         "date": "2025-05-14",
         "positionAbsolute": 14,
         "included": false
       },
       {
-        "value": 0.56,
-        "betterResultsCount": 11,
-        "allResultsCount": 26,
+        "value": 0.6486,
+        "betterResultsCount": 13,
+        "allResultsCount": 38,
         "date": "2025-04-17",
-        "positionAbsolute": 12,
+        "positionAbsolute": 14,
         "included": false
       },
       {
@@ -1552,9 +1544,9 @@
     ]
   },
   {
-    "position": 15,
+    "position": 14,
     "nickname": "CHLEBEK",
-    "score": 0.62,
+    "score": 0.6377,
     "entriesCount": 8,
     "scores": [
       {
@@ -1590,19 +1582,19 @@
         "included": true
       },
       {
-        "value": 0.96,
+        "value": 0.9737,
         "betterResultsCount": 1,
-        "allResultsCount": 26,
+        "allResultsCount": 39,
         "date": "2025-05-14",
         "positionAbsolute": 2,
         "included": true
       },
       {
-        "value": 0.44,
-        "betterResultsCount": 14,
-        "allResultsCount": 26,
+        "value": 0.5676,
+        "betterResultsCount": 16,
+        "allResultsCount": 38,
         "date": "2025-04-17",
-        "positionAbsolute": 15,
+        "positionAbsolute": 17,
         "included": true
       },
       {
@@ -1624,9 +1616,9 @@
     ]
   },
   {
-    "position": 16,
+    "position": 15,
     "nickname": "LUCKY LUKE",
-    "score": 0.583,
+    "score": 0.5978,
     "entriesCount": 6,
     "scores": [
       {
@@ -1654,19 +1646,19 @@
         "included": true
       },
       {
-        "value": 0.84,
+        "value": 0.8919,
         "betterResultsCount": 4,
-        "allResultsCount": 26,
+        "allResultsCount": 38,
         "date": "2025-08-21",
         "positionAbsolute": 5,
         "included": true
       },
       {
-        "value": 0.72,
-        "betterResultsCount": 7,
-        "allResultsCount": 26,
+        "value": 0.7568,
+        "betterResultsCount": 9,
+        "allResultsCount": 38,
         "date": "2025-04-17",
-        "positionAbsolute": 8,
+        "positionAbsolute": 10,
         "included": true
       },
       {
@@ -1675,6 +1667,38 @@
         "allResultsCount": 36,
         "date": "2024-07-11",
         "positionAbsolute": 23,
+        "included": true
+      }
+    ]
+  },
+  {
+    "position": 16,
+    "nickname": "KRATA",
+    "score": 0.5722,
+    "entriesCount": 3,
+    "scores": [
+      {
+        "value": 0.72,
+        "betterResultsCount": 7,
+        "allResultsCount": 26,
+        "date": "2025-09-11",
+        "positionAbsolute": 8,
+        "included": true
+      },
+      {
+        "value": 0.8649,
+        "betterResultsCount": 5,
+        "allResultsCount": 38,
+        "date": "2025-08-21",
+        "positionAbsolute": 6,
+        "included": true
+      },
+      {
+        "value": 0.1316,
+        "betterResultsCount": 33,
+        "allResultsCount": 39,
+        "date": "2025-05-14",
+        "positionAbsolute": 34,
         "included": true
       }
     ]
@@ -1736,7 +1760,7 @@
       {
         "value": 1,
         "betterResultsCount": 0,
-        "allResultsCount": 26,
+        "allResultsCount": 38,
         "date": "2025-08-21",
         "positionAbsolute": 1,
         "included": true
@@ -1760,15 +1784,15 @@
       {
         "value": 1,
         "betterResultsCount": 0,
-        "allResultsCount": 26,
+        "allResultsCount": 39,
         "date": "2025-05-14",
         "positionAbsolute": 1,
         "included": false
       },
       {
-        "value": 0.88,
+        "value": 0.9189,
         "betterResultsCount": 3,
-        "allResultsCount": 26,
+        "allResultsCount": 38,
         "date": "2025-04-17",
         "positionAbsolute": 4,
         "included": false
@@ -1884,6 +1908,30 @@
         "date": "2025-09-11",
         "positionAbsolute": 21,
         "included": true
+      },
+      {
+        "value": 0.2162,
+        "betterResultsCount": 29,
+        "allResultsCount": 38,
+        "date": "2025-08-21",
+        "positionAbsolute": 30,
+        "included": false
+      },
+      {
+        "value": 0.1053,
+        "betterResultsCount": 34,
+        "allResultsCount": 39,
+        "date": "2025-05-14",
+        "positionAbsolute": 35,
+        "included": false
+      },
+      {
+        "value": 0.0811,
+        "betterResultsCount": 34,
+        "allResultsCount": 38,
+        "date": "2025-04-17",
+        "positionAbsolute": 35,
+        "included": false
       }
     ]
   },
@@ -1966,11 +2014,11 @@
         "included": false
       },
       {
-        "value": 0.76,
-        "betterResultsCount": 6,
-        "allResultsCount": 26,
+        "value": 0.8108,
+        "betterResultsCount": 7,
+        "allResultsCount": 38,
         "date": "2025-08-21",
-        "positionAbsolute": 7,
+        "positionAbsolute": 8,
         "included": false
       },
       {
@@ -1982,19 +2030,19 @@
         "included": false
       },
       {
-        "value": 0.44,
-        "betterResultsCount": 14,
-        "allResultsCount": 26,
+        "value": 0.6053,
+        "betterResultsCount": 15,
+        "allResultsCount": 39,
         "date": "2025-05-14",
-        "positionAbsolute": 15,
+        "positionAbsolute": 16,
         "included": false
       },
       {
-        "value": 0.2,
-        "betterResultsCount": 20,
-        "allResultsCount": 26,
+        "value": 0.3514,
+        "betterResultsCount": 24,
+        "allResultsCount": 38,
         "date": "2025-04-17",
-        "positionAbsolute": 21,
+        "positionAbsolute": 25,
         "included": false
       },
       {
@@ -2018,7 +2066,7 @@
   {
     "position": 20,
     "nickname": "WILCZU",
-    "score": 0.51,
+    "score": 0.5316,
     "entriesCount": 8,
     "scores": [
       {
@@ -2054,11 +2102,11 @@
         "included": true
       },
       {
-        "value": 0.68,
-        "betterResultsCount": 8,
-        "allResultsCount": 26,
+        "value": 0.7297,
+        "betterResultsCount": 10,
+        "allResultsCount": 38,
         "date": "2025-08-21",
-        "positionAbsolute": 9,
+        "positionAbsolute": 11,
         "included": true
       },
       {
@@ -2078,9 +2126,9 @@
         "included": true
       },
       {
-        "value": 0.64,
+        "value": 0.7632,
         "betterResultsCount": 9,
-        "allResultsCount": 26,
+        "allResultsCount": 39,
         "date": "2025-05-14",
         "positionAbsolute": 10,
         "included": true
@@ -2182,11 +2230,11 @@
         "included": false
       },
       {
-        "value": 0.36,
-        "betterResultsCount": 16,
-        "allResultsCount": 26,
+        "value": 0.4865,
+        "betterResultsCount": 19,
+        "allResultsCount": 38,
         "date": "2025-08-21",
-        "positionAbsolute": 17,
+        "positionAbsolute": 20,
         "included": false
       },
       {
@@ -2206,11 +2254,11 @@
         "included": false
       },
       {
-        "value": 0.08,
-        "betterResultsCount": 23,
-        "allResultsCount": 26,
+        "value": 0.2703,
+        "betterResultsCount": 27,
+        "allResultsCount": 38,
         "date": "2025-04-17",
-        "positionAbsolute": 24,
+        "positionAbsolute": 28,
         "included": false
       },
       {
@@ -2342,11 +2390,11 @@
         "included": false
       },
       {
-        "value": 0.16,
-        "betterResultsCount": 21,
-        "allResultsCount": 26,
+        "value": 0.3243,
+        "betterResultsCount": 25,
+        "allResultsCount": 38,
         "date": "2025-08-21",
-        "positionAbsolute": 22,
+        "positionAbsolute": 26,
         "included": false
       },
       {
@@ -2358,19 +2406,19 @@
         "included": false
       },
       {
-        "value": 0.72,
+        "value": 0.8158,
         "betterResultsCount": 7,
-        "allResultsCount": 26,
+        "allResultsCount": 39,
         "date": "2025-05-14",
         "positionAbsolute": 8,
         "included": false
       },
       {
-        "value": 0.4,
-        "betterResultsCount": 15,
-        "allResultsCount": 26,
+        "value": 0.5135,
+        "betterResultsCount": 18,
+        "allResultsCount": 38,
         "date": "2025-04-17",
-        "positionAbsolute": 16,
+        "positionAbsolute": 19,
         "included": false
       },
       {
@@ -2409,6 +2457,38 @@
   },
   {
     "position": 23,
+    "nickname": "BODEK",
+    "score": 0.5081,
+    "entriesCount": 3,
+    "scores": [
+      {
+        "value": 0.72,
+        "betterResultsCount": 7,
+        "allResultsCount": 26,
+        "date": "2025-10-16",
+        "positionAbsolute": 8,
+        "included": true
+      },
+      {
+        "value": 0.12,
+        "betterResultsCount": 22,
+        "allResultsCount": 26,
+        "date": "2025-09-11",
+        "positionAbsolute": 23,
+        "included": true
+      },
+      {
+        "value": 0.6842,
+        "betterResultsCount": 12,
+        "allResultsCount": 39,
+        "date": "2025-05-14",
+        "positionAbsolute": 13,
+        "included": true
+      }
+    ]
+  },
+  {
+    "position": 24,
     "nickname": "PIOTR 90+",
     "score": 0.5,
     "entriesCount": 4,
@@ -2448,7 +2528,7 @@
     ]
   },
   {
-    "position": 24,
+    "position": 25,
     "nickname": "MARCIN GŁADKOWSKI",
     "score": 0.461,
     "entriesCount": 8,
@@ -2526,11 +2606,11 @@
         "included": false
       },
       {
-        "value": 0.72,
-        "betterResultsCount": 7,
-        "allResultsCount": 26,
+        "value": 0.7568,
+        "betterResultsCount": 9,
+        "allResultsCount": 38,
         "date": "2025-08-21",
-        "positionAbsolute": 8,
+        "positionAbsolute": 10,
         "included": false
       },
       {
@@ -2548,43 +2628,43 @@
         "date": "2025-06-12",
         "positionAbsolute": 7,
         "included": false
-      }
-    ]
-  },
-  {
-    "position": 25,
-    "nickname": "BODEK",
-    "score": 0.4533,
-    "entriesCount": 3,
-    "scores": [
-      {
-        "value": 0.72,
-        "betterResultsCount": 7,
-        "allResultsCount": 26,
-        "date": "2025-10-16",
-        "positionAbsolute": 8,
-        "included": true
       },
       {
-        "value": 0.12,
-        "betterResultsCount": 22,
-        "allResultsCount": 26,
-        "date": "2025-09-11",
-        "positionAbsolute": 23,
-        "included": true
-      },
-      {
-        "value": 0.52,
-        "betterResultsCount": 12,
-        "allResultsCount": 26,
-        "date": "2025-05-14",
-        "positionAbsolute": 13,
-        "included": true
+        "value": 0.5405,
+        "betterResultsCount": 17,
+        "allResultsCount": 38,
+        "date": "2025-04-17",
+        "positionAbsolute": 18,
+        "included": false
       }
     ]
   },
   {
     "position": 26,
+    "nickname": "SSSOII",
+    "score": 0.4544,
+    "entriesCount": 2,
+    "scores": [
+      {
+        "value": 0.125,
+        "betterResultsCount": 21,
+        "allResultsCount": 25,
+        "date": "2026-07-16",
+        "positionAbsolute": 22,
+        "included": true
+      },
+      {
+        "value": 0.7838,
+        "betterResultsCount": 8,
+        "allResultsCount": 38,
+        "date": "2025-04-17",
+        "positionAbsolute": 9,
+        "included": true
+      }
+    ]
+  },
+  {
+    "position": 27,
     "nickname": "KOCZI",
     "score": 0.43,
     "entriesCount": 4,
@@ -2624,7 +2704,159 @@
     ]
   },
   {
-    "position": 27,
+    "position": 28,
+    "nickname": "HENIEK",
+    "score": 0.4194,
+    "entriesCount": 8,
+    "scores": [
+      {
+        "value": 0.4,
+        "betterResultsCount": 15,
+        "allResultsCount": 26,
+        "date": "2026-05-14",
+        "positionAbsolute": 16,
+        "included": true
+      },
+      {
+        "value": 0.08,
+        "betterResultsCount": 23,
+        "allResultsCount": 26,
+        "date": "2026-04-23",
+        "positionAbsolute": 24,
+        "included": true
+      },
+      {
+        "value": 0.52,
+        "betterResultsCount": 12,
+        "allResultsCount": 26,
+        "date": "2026-03-12",
+        "positionAbsolute": 13,
+        "included": true
+      },
+      {
+        "value": 0.3784,
+        "betterResultsCount": 23,
+        "allResultsCount": 38,
+        "date": "2025-08-21",
+        "positionAbsolute": 24,
+        "included": true
+      },
+      {
+        "value": 0.2,
+        "betterResultsCount": 20,
+        "allResultsCount": 26,
+        "date": "2025-07-24",
+        "positionAbsolute": 21,
+        "included": true
+      },
+      {
+        "value": 0.36,
+        "betterResultsCount": 16,
+        "allResultsCount": 26,
+        "date": "2025-06-12",
+        "positionAbsolute": 17,
+        "included": true
+      },
+      {
+        "value": 0.5789,
+        "betterResultsCount": 16,
+        "allResultsCount": 39,
+        "date": "2025-05-14",
+        "positionAbsolute": 17,
+        "included": true
+      },
+      {
+        "value": 0.8378,
+        "betterResultsCount": 6,
+        "allResultsCount": 38,
+        "date": "2025-04-17",
+        "positionAbsolute": 7,
+        "included": true
+      },
+      {
+        "value": 0.8529,
+        "betterResultsCount": 5,
+        "allResultsCount": 35,
+        "date": "2024-10-10",
+        "positionAbsolute": 6,
+        "included": false
+      },
+      {
+        "value": 0.4,
+        "betterResultsCount": 15,
+        "allResultsCount": 26,
+        "date": "2024-09-19",
+        "positionAbsolute": 16,
+        "included": false
+      },
+      {
+        "value": 0.56,
+        "betterResultsCount": 11,
+        "allResultsCount": 26,
+        "date": "2024-08-22",
+        "positionAbsolute": 12,
+        "included": false
+      },
+      {
+        "value": 0.5143,
+        "betterResultsCount": 17,
+        "allResultsCount": 36,
+        "date": "2024-07-11",
+        "positionAbsolute": 18,
+        "included": false
+      }
+    ]
+  },
+  {
+    "position": 29,
+    "nickname": "SIZAR",
+    "score": 0.4102,
+    "entriesCount": 5,
+    "scores": [
+      {
+        "value": 0.4583,
+        "betterResultsCount": 13,
+        "allResultsCount": 25,
+        "date": "2026-07-16",
+        "positionAbsolute": 14,
+        "included": true
+      },
+      {
+        "value": 0.4,
+        "betterResultsCount": 15,
+        "allResultsCount": 26,
+        "date": "2026-06-18",
+        "positionAbsolute": 16,
+        "included": true
+      },
+      {
+        "value": 0.5405,
+        "betterResultsCount": 17,
+        "allResultsCount": 38,
+        "date": "2025-08-21",
+        "positionAbsolute": 18,
+        "included": true
+      },
+      {
+        "value": 0.4167,
+        "betterResultsCount": 14,
+        "allResultsCount": 25,
+        "date": "2025-03-13",
+        "positionAbsolute": 15,
+        "included": true
+      },
+      {
+        "value": 0.2353,
+        "betterResultsCount": 26,
+        "allResultsCount": 35,
+        "date": "2024-10-10",
+        "positionAbsolute": 27,
+        "included": true
+      }
+    ]
+  },
+  {
+    "position": 30,
     "nickname": "CHLEBUS KAMIL",
     "score": 0.4079,
     "entriesCount": 8,
@@ -2702,11 +2934,11 @@
         "included": false
       },
       {
-        "value": 0.44,
-        "betterResultsCount": 14,
-        "allResultsCount": 26,
+        "value": 0.5676,
+        "betterResultsCount": 16,
+        "allResultsCount": 38,
         "date": "2025-08-21",
-        "positionAbsolute": 15,
+        "positionAbsolute": 17,
         "included": false
       },
       {
@@ -2726,19 +2958,19 @@
         "included": false
       },
       {
-        "value": 0.36,
-        "betterResultsCount": 16,
-        "allResultsCount": 26,
+        "value": 0.5526,
+        "betterResultsCount": 17,
+        "allResultsCount": 39,
         "date": "2025-05-14",
-        "positionAbsolute": 17,
+        "positionAbsolute": 18,
         "included": false
       },
       {
-        "value": 0.64,
-        "betterResultsCount": 9,
-        "allResultsCount": 26,
+        "value": 0.7027,
+        "betterResultsCount": 11,
+        "allResultsCount": 38,
         "date": "2025-04-17",
-        "positionAbsolute": 10,
+        "positionAbsolute": 12,
         "included": false
       },
       {
@@ -2760,47 +2992,7 @@
     ]
   },
   {
-    "position": 28,
-    "nickname": "SIZAR",
-    "score": 0.3776,
-    "entriesCount": 4,
-    "scores": [
-      {
-        "value": 0.4583,
-        "betterResultsCount": 13,
-        "allResultsCount": 25,
-        "date": "2026-07-16",
-        "positionAbsolute": 14,
-        "included": true
-      },
-      {
-        "value": 0.4,
-        "betterResultsCount": 15,
-        "allResultsCount": 26,
-        "date": "2026-06-18",
-        "positionAbsolute": 16,
-        "included": true
-      },
-      {
-        "value": 0.4167,
-        "betterResultsCount": 14,
-        "allResultsCount": 25,
-        "date": "2025-03-13",
-        "positionAbsolute": 15,
-        "included": true
-      },
-      {
-        "value": 0.2353,
-        "betterResultsCount": 26,
-        "allResultsCount": 35,
-        "date": "2024-10-10",
-        "positionAbsolute": 27,
-        "included": true
-      }
-    ]
-  },
-  {
-    "position": 29,
+    "position": 31,
     "nickname": "BALU",
     "score": 0.3719,
     "entriesCount": 6,
@@ -2851,134 +3043,6 @@
         "allResultsCount": 36,
         "date": "2024-07-11",
         "positionAbsolute": 16,
-        "included": true
-      }
-    ]
-  },
-  {
-    "position": 30,
-    "nickname": "HENIEK",
-    "score": 0.37,
-    "entriesCount": 8,
-    "scores": [
-      {
-        "value": 0.4,
-        "betterResultsCount": 15,
-        "allResultsCount": 26,
-        "date": "2026-05-14",
-        "positionAbsolute": 16,
-        "included": true
-      },
-      {
-        "value": 0.08,
-        "betterResultsCount": 23,
-        "allResultsCount": 26,
-        "date": "2026-04-23",
-        "positionAbsolute": 24,
-        "included": true
-      },
-      {
-        "value": 0.52,
-        "betterResultsCount": 12,
-        "allResultsCount": 26,
-        "date": "2026-03-12",
-        "positionAbsolute": 13,
-        "included": true
-      },
-      {
-        "value": 0.24,
-        "betterResultsCount": 19,
-        "allResultsCount": 26,
-        "date": "2025-08-21",
-        "positionAbsolute": 20,
-        "included": true
-      },
-      {
-        "value": 0.2,
-        "betterResultsCount": 20,
-        "allResultsCount": 26,
-        "date": "2025-07-24",
-        "positionAbsolute": 21,
-        "included": true
-      },
-      {
-        "value": 0.36,
-        "betterResultsCount": 16,
-        "allResultsCount": 26,
-        "date": "2025-06-12",
-        "positionAbsolute": 17,
-        "included": true
-      },
-      {
-        "value": 0.4,
-        "betterResultsCount": 15,
-        "allResultsCount": 26,
-        "date": "2025-05-14",
-        "positionAbsolute": 16,
-        "included": true
-      },
-      {
-        "value": 0.76,
-        "betterResultsCount": 6,
-        "allResultsCount": 26,
-        "date": "2025-04-17",
-        "positionAbsolute": 7,
-        "included": true
-      },
-      {
-        "value": 0.8529,
-        "betterResultsCount": 5,
-        "allResultsCount": 35,
-        "date": "2024-10-10",
-        "positionAbsolute": 6,
-        "included": false
-      },
-      {
-        "value": 0.4,
-        "betterResultsCount": 15,
-        "allResultsCount": 26,
-        "date": "2024-09-19",
-        "positionAbsolute": 16,
-        "included": false
-      },
-      {
-        "value": 0.56,
-        "betterResultsCount": 11,
-        "allResultsCount": 26,
-        "date": "2024-08-22",
-        "positionAbsolute": 12,
-        "included": false
-      },
-      {
-        "value": 0.5143,
-        "betterResultsCount": 17,
-        "allResultsCount": 36,
-        "date": "2024-07-11",
-        "positionAbsolute": 18,
-        "included": false
-      }
-    ]
-  },
-  {
-    "position": 31,
-    "nickname": "PASEK MARCIN",
-    "score": 0.36,
-    "entriesCount": 2,
-    "scores": [
-      {
-        "value": 0.24,
-        "betterResultsCount": 19,
-        "allResultsCount": 26,
-        "date": "2026-06-18",
-        "positionAbsolute": 20,
-        "included": true
-      },
-      {
-        "value": 0.48,
-        "betterResultsCount": 13,
-        "allResultsCount": 26,
-        "date": "2026-03-12",
-        "positionAbsolute": 14,
         "included": true
       }
     ]
@@ -3054,11 +3118,11 @@
         "included": true
       },
       {
-        "value": 0.6,
-        "betterResultsCount": 10,
-        "allResultsCount": 26,
+        "value": 0.6757,
+        "betterResultsCount": 12,
+        "allResultsCount": 38,
         "date": "2025-08-21",
-        "positionAbsolute": 11,
+        "positionAbsolute": 13,
         "included": false
       },
       {
@@ -3078,19 +3142,19 @@
         "included": false
       },
       {
-        "value": 0.2,
-        "betterResultsCount": 20,
-        "allResultsCount": 26,
+        "value": 0.4474,
+        "betterResultsCount": 21,
+        "allResultsCount": 39,
         "date": "2025-05-14",
-        "positionAbsolute": 21,
+        "positionAbsolute": 22,
         "included": false
       },
       {
-        "value": 0.16,
-        "betterResultsCount": 21,
-        "allResultsCount": 26,
+        "value": 0.3243,
+        "betterResultsCount": 25,
+        "allResultsCount": 38,
         "date": "2025-04-17",
-        "positionAbsolute": 22,
+        "positionAbsolute": 26,
         "included": false
       },
       {
@@ -3129,6 +3193,142 @@
   },
   {
     "position": 33,
+    "nickname": "BUCHU",
+    "score": 0.346,
+    "entriesCount": 2,
+    "scores": [
+      {
+        "value": 0.2973,
+        "betterResultsCount": 26,
+        "allResultsCount": 38,
+        "date": "2025-08-21",
+        "positionAbsolute": 27,
+        "included": true
+      },
+      {
+        "value": 0.3947,
+        "betterResultsCount": 23,
+        "allResultsCount": 39,
+        "date": "2025-05-14",
+        "positionAbsolute": 24,
+        "included": true
+      }
+    ]
+  },
+  {
+    "position": 34,
+    "nickname": "WOJT",
+    "score": 0.3445,
+    "entriesCount": 8,
+    "scores": [
+      {
+        "value": 0.16,
+        "betterResultsCount": 21,
+        "allResultsCount": 26,
+        "date": "2026-08-13",
+        "positionAbsolute": 22,
+        "included": true
+      },
+      {
+        "value": 0.68,
+        "betterResultsCount": 8,
+        "allResultsCount": 26,
+        "date": "2026-05-14",
+        "positionAbsolute": 9,
+        "included": true
+      },
+      {
+        "value": 0.08,
+        "betterResultsCount": 23,
+        "allResultsCount": 26,
+        "date": "2025-10-16",
+        "positionAbsolute": 24,
+        "included": true
+      },
+      {
+        "value": 0.4324,
+        "betterResultsCount": 21,
+        "allResultsCount": 38,
+        "date": "2025-08-21",
+        "positionAbsolute": 22,
+        "included": true
+      },
+      {
+        "value": 0.24,
+        "betterResultsCount": 19,
+        "allResultsCount": 26,
+        "date": "2025-07-24",
+        "positionAbsolute": 20,
+        "included": true
+      },
+      {
+        "value": 0.2,
+        "betterResultsCount": 20,
+        "allResultsCount": 26,
+        "date": "2025-06-12",
+        "positionAbsolute": 21,
+        "included": true
+      },
+      {
+        "value": 0.3421,
+        "betterResultsCount": 25,
+        "allResultsCount": 39,
+        "date": "2025-05-14",
+        "positionAbsolute": 26,
+        "included": true
+      },
+      {
+        "value": 0.6216,
+        "betterResultsCount": 14,
+        "allResultsCount": 38,
+        "date": "2025-04-17",
+        "positionAbsolute": 15,
+        "included": true
+      },
+      {
+        "value": 0.0833,
+        "betterResultsCount": 22,
+        "allResultsCount": 25,
+        "date": "2025-03-13",
+        "positionAbsolute": 23,
+        "included": false
+      },
+      {
+        "value": 0.7941,
+        "betterResultsCount": 7,
+        "allResultsCount": 35,
+        "date": "2024-10-10",
+        "positionAbsolute": 8,
+        "included": false
+      },
+      {
+        "value": 0.32,
+        "betterResultsCount": 17,
+        "allResultsCount": 26,
+        "date": "2024-09-19",
+        "positionAbsolute": 18,
+        "included": false
+      },
+      {
+        "value": 0.52,
+        "betterResultsCount": 12,
+        "allResultsCount": 26,
+        "date": "2024-08-22",
+        "positionAbsolute": 13,
+        "included": false
+      },
+      {
+        "value": 0.0857,
+        "betterResultsCount": 32,
+        "allResultsCount": 36,
+        "date": "2024-07-11",
+        "positionAbsolute": 33,
+        "included": false
+      }
+    ]
+  },
+  {
+    "position": 35,
     "nickname": "TEA3K",
     "score": 0.3383,
     "entriesCount": 2,
@@ -3152,9 +3352,65 @@
     ]
   },
   {
-    "position": 34,
+    "position": 36,
+    "nickname": "BLACK MAMBA",
+    "score": 0.3382,
+    "entriesCount": 6,
+    "scores": [
+      {
+        "value": 0.16,
+        "betterResultsCount": 21,
+        "allResultsCount": 26,
+        "date": "2025-06-12",
+        "positionAbsolute": 22,
+        "included": true
+      },
+      {
+        "value": 0.2632,
+        "betterResultsCount": 28,
+        "allResultsCount": 39,
+        "date": "2025-05-14",
+        "positionAbsolute": 29,
+        "included": true
+      },
+      {
+        "value": 0.4324,
+        "betterResultsCount": 21,
+        "allResultsCount": 38,
+        "date": "2025-04-17",
+        "positionAbsolute": 22,
+        "included": true
+      },
+      {
+        "value": 0.3333,
+        "betterResultsCount": 16,
+        "allResultsCount": 25,
+        "date": "2025-03-13",
+        "positionAbsolute": 17,
+        "included": true
+      },
+      {
+        "value": 0.44,
+        "betterResultsCount": 14,
+        "allResultsCount": 26,
+        "date": "2024-09-19",
+        "positionAbsolute": 15,
+        "included": true
+      },
+      {
+        "value": 0.4,
+        "betterResultsCount": 21,
+        "allResultsCount": 36,
+        "date": "2024-07-11",
+        "positionAbsolute": 22,
+        "included": true
+      }
+    ]
+  },
+  {
+    "position": 37,
     "nickname": "MAREK BK",
-    "score": 0.3102,
+    "score": 0.3239,
     "entriesCount": 8,
     "scores": [
       {
@@ -3206,11 +3462,11 @@
         "included": true
       },
       {
-        "value": 0.08,
-        "betterResultsCount": 23,
-        "allResultsCount": 26,
+        "value": 0.1892,
+        "betterResultsCount": 30,
+        "allResultsCount": 38,
         "date": "2025-08-21",
-        "positionAbsolute": 24,
+        "positionAbsolute": 31,
         "included": true
       },
       {
@@ -3227,6 +3483,22 @@
         "allResultsCount": 26,
         "date": "2025-06-12",
         "positionAbsolute": 24,
+        "included": false
+      },
+      {
+        "value": 0.3684,
+        "betterResultsCount": 24,
+        "allResultsCount": 39,
+        "date": "2025-05-14",
+        "positionAbsolute": 25,
+        "included": false
+      },
+      {
+        "value": 0.1622,
+        "betterResultsCount": 31,
+        "allResultsCount": 38,
+        "date": "2025-04-17",
+        "positionAbsolute": 32,
         "included": false
       },
       {
@@ -3248,7 +3520,39 @@
     ]
   },
   {
-    "position": 35,
+    "position": 38,
+    "nickname": "PASEK MARCIN",
+    "score": 0.3102,
+    "entriesCount": 3,
+    "scores": [
+      {
+        "value": 0.24,
+        "betterResultsCount": 19,
+        "allResultsCount": 26,
+        "date": "2026-06-18",
+        "positionAbsolute": 20,
+        "included": true
+      },
+      {
+        "value": 0.48,
+        "betterResultsCount": 13,
+        "allResultsCount": 26,
+        "date": "2026-03-12",
+        "positionAbsolute": 14,
+        "included": true
+      },
+      {
+        "value": 0.2105,
+        "betterResultsCount": 30,
+        "allResultsCount": 39,
+        "date": "2025-05-14",
+        "positionAbsolute": 31,
+        "included": true
+      }
+    ]
+  },
+  {
+    "position": 39,
     "nickname": "MLODY93",
     "score": 0.3004,
     "entriesCount": 8,
@@ -3334,11 +3638,11 @@
         "included": false
       },
       {
-        "value": 0,
-        "betterResultsCount": 25,
-        "allResultsCount": 26,
+        "value": 0.027,
+        "betterResultsCount": 36,
+        "allResultsCount": 38,
         "date": "2025-08-21",
-        "positionAbsolute": 26,
+        "positionAbsolute": 37,
         "included": false
       },
       {
@@ -3358,19 +3662,19 @@
         "included": false
       },
       {
-        "value": 0.28,
-        "betterResultsCount": 18,
-        "allResultsCount": 26,
+        "value": 0.5,
+        "betterResultsCount": 19,
+        "allResultsCount": 39,
         "date": "2025-05-14",
-        "positionAbsolute": 19,
+        "positionAbsolute": 20,
         "included": false
       },
       {
-        "value": 0.12,
-        "betterResultsCount": 22,
-        "allResultsCount": 26,
+        "value": 0.2973,
+        "betterResultsCount": 26,
+        "allResultsCount": 38,
         "date": "2025-04-17",
-        "positionAbsolute": 23,
+        "positionAbsolute": 27,
         "included": false
       },
       {
@@ -3416,175 +3720,7 @@
     ]
   },
   {
-    "position": 36,
-    "nickname": "WOJT",
-    "score": 0.29,
-    "entriesCount": 8,
-    "scores": [
-      {
-        "value": 0.16,
-        "betterResultsCount": 21,
-        "allResultsCount": 26,
-        "date": "2026-08-13",
-        "positionAbsolute": 22,
-        "included": true
-      },
-      {
-        "value": 0.68,
-        "betterResultsCount": 8,
-        "allResultsCount": 26,
-        "date": "2026-05-14",
-        "positionAbsolute": 9,
-        "included": true
-      },
-      {
-        "value": 0.08,
-        "betterResultsCount": 23,
-        "allResultsCount": 26,
-        "date": "2025-10-16",
-        "positionAbsolute": 24,
-        "included": true
-      },
-      {
-        "value": 0.32,
-        "betterResultsCount": 17,
-        "allResultsCount": 26,
-        "date": "2025-08-21",
-        "positionAbsolute": 18,
-        "included": true
-      },
-      {
-        "value": 0.24,
-        "betterResultsCount": 19,
-        "allResultsCount": 26,
-        "date": "2025-07-24",
-        "positionAbsolute": 20,
-        "included": true
-      },
-      {
-        "value": 0.2,
-        "betterResultsCount": 20,
-        "allResultsCount": 26,
-        "date": "2025-06-12",
-        "positionAbsolute": 21,
-        "included": true
-      },
-      {
-        "value": 0.12,
-        "betterResultsCount": 22,
-        "allResultsCount": 26,
-        "date": "2025-05-14",
-        "positionAbsolute": 23,
-        "included": true
-      },
-      {
-        "value": 0.52,
-        "betterResultsCount": 12,
-        "allResultsCount": 26,
-        "date": "2025-04-17",
-        "positionAbsolute": 13,
-        "included": true
-      },
-      {
-        "value": 0.0833,
-        "betterResultsCount": 22,
-        "allResultsCount": 25,
-        "date": "2025-03-13",
-        "positionAbsolute": 23,
-        "included": false
-      },
-      {
-        "value": 0.7941,
-        "betterResultsCount": 7,
-        "allResultsCount": 35,
-        "date": "2024-10-10",
-        "positionAbsolute": 8,
-        "included": false
-      },
-      {
-        "value": 0.32,
-        "betterResultsCount": 17,
-        "allResultsCount": 26,
-        "date": "2024-09-19",
-        "positionAbsolute": 18,
-        "included": false
-      },
-      {
-        "value": 0.52,
-        "betterResultsCount": 12,
-        "allResultsCount": 26,
-        "date": "2024-08-22",
-        "positionAbsolute": 13,
-        "included": false
-      },
-      {
-        "value": 0.0857,
-        "betterResultsCount": 32,
-        "allResultsCount": 36,
-        "date": "2024-07-11",
-        "positionAbsolute": 33,
-        "included": false
-      }
-    ]
-  },
-  {
-    "position": 37,
-    "nickname": "BLACK MAMBA",
-    "score": 0.2756,
-    "entriesCount": 6,
-    "scores": [
-      {
-        "value": 0.16,
-        "betterResultsCount": 21,
-        "allResultsCount": 26,
-        "date": "2025-06-12",
-        "positionAbsolute": 22,
-        "included": true
-      },
-      {
-        "value": 0.04,
-        "betterResultsCount": 24,
-        "allResultsCount": 26,
-        "date": "2025-05-14",
-        "positionAbsolute": 25,
-        "included": true
-      },
-      {
-        "value": 0.28,
-        "betterResultsCount": 18,
-        "allResultsCount": 26,
-        "date": "2025-04-17",
-        "positionAbsolute": 19,
-        "included": true
-      },
-      {
-        "value": 0.3333,
-        "betterResultsCount": 16,
-        "allResultsCount": 25,
-        "date": "2025-03-13",
-        "positionAbsolute": 17,
-        "included": true
-      },
-      {
-        "value": 0.44,
-        "betterResultsCount": 14,
-        "allResultsCount": 26,
-        "date": "2024-09-19",
-        "positionAbsolute": 15,
-        "included": true
-      },
-      {
-        "value": 0.4,
-        "betterResultsCount": 21,
-        "allResultsCount": 36,
-        "date": "2024-07-11",
-        "positionAbsolute": 22,
-        "included": true
-      }
-    ]
-  },
-  {
-    "position": 38,
+    "position": 40,
     "nickname": "LOLOBERCIK",
     "score": 0.2667,
     "entriesCount": 3,
@@ -3616,7 +3752,103 @@
     ]
   },
   {
-    "position": 39,
+    "position": 41,
+    "nickname": "WIDUCHKACPER",
+    "score": 0.2631,
+    "entriesCount": 8,
+    "scores": [
+      {
+        "value": 0.04,
+        "betterResultsCount": 24,
+        "allResultsCount": 26,
+        "date": "2026-06-18",
+        "positionAbsolute": 25,
+        "included": true
+      },
+      {
+        "value": 0.36,
+        "betterResultsCount": 16,
+        "allResultsCount": 26,
+        "date": "2026-05-14",
+        "positionAbsolute": 17,
+        "included": true
+      },
+      {
+        "value": 0.68,
+        "betterResultsCount": 8,
+        "allResultsCount": 26,
+        "date": "2026-04-23",
+        "positionAbsolute": 9,
+        "included": true
+      },
+      {
+        "value": 0.04,
+        "betterResultsCount": 24,
+        "allResultsCount": 26,
+        "date": "2025-09-11",
+        "positionAbsolute": 25,
+        "included": true
+      },
+      {
+        "value": 0.3514,
+        "betterResultsCount": 24,
+        "allResultsCount": 38,
+        "date": "2025-08-21",
+        "positionAbsolute": 25,
+        "included": true
+      },
+      {
+        "value": 0.12,
+        "betterResultsCount": 22,
+        "allResultsCount": 26,
+        "date": "2025-07-24",
+        "positionAbsolute": 23,
+        "included": true
+      },
+      {
+        "value": 0.04,
+        "betterResultsCount": 24,
+        "allResultsCount": 26,
+        "date": "2025-06-12",
+        "positionAbsolute": 25,
+        "included": true
+      },
+      {
+        "value": 0.4737,
+        "betterResultsCount": 20,
+        "allResultsCount": 39,
+        "date": "2025-05-14",
+        "positionAbsolute": 21,
+        "included": true
+      },
+      {
+        "value": 0.3784,
+        "betterResultsCount": 23,
+        "allResultsCount": 38,
+        "date": "2025-04-17",
+        "positionAbsolute": 24,
+        "included": false
+      },
+      {
+        "value": 0.2647,
+        "betterResultsCount": 25,
+        "allResultsCount": 35,
+        "date": "2024-10-10",
+        "positionAbsolute": 26,
+        "included": false
+      },
+      {
+        "value": 0.1429,
+        "betterResultsCount": 30,
+        "allResultsCount": 36,
+        "date": "2024-07-11",
+        "positionAbsolute": 31,
+        "included": false
+      }
+    ]
+  },
+  {
+    "position": 42,
     "nickname": "JACOSZKOWY",
     "score": 0.26,
     "entriesCount": 2,
@@ -3640,7 +3872,7 @@
     ]
   },
   {
-    "position": 40,
+    "position": 43,
     "nickname": "DAAWIDEK",
     "score": 0.26,
     "entriesCount": 2,
@@ -3664,7 +3896,7 @@
     ]
   },
   {
-    "position": 41,
+    "position": 44,
     "nickname": "TIM7",
     "score": 0.25,
     "entriesCount": 8,
@@ -3734,11 +3966,11 @@
         "included": true
       },
       {
-        "value": 0.12,
-        "betterResultsCount": 22,
-        "allResultsCount": 26,
+        "value": 0.2703,
+        "betterResultsCount": 27,
+        "allResultsCount": 38,
         "date": "2025-08-21",
-        "positionAbsolute": 23,
+        "positionAbsolute": 28,
         "included": false
       },
       {
@@ -3758,19 +3990,19 @@
         "included": false
       },
       {
-        "value": 0.16,
-        "betterResultsCount": 21,
-        "allResultsCount": 26,
+        "value": 0.4211,
+        "betterResultsCount": 22,
+        "allResultsCount": 39,
         "date": "2025-05-14",
-        "positionAbsolute": 22,
+        "positionAbsolute": 23,
         "included": false
       },
       {
-        "value": 0.04,
-        "betterResultsCount": 24,
-        "allResultsCount": 26,
+        "value": 0.2432,
+        "betterResultsCount": 28,
+        "allResultsCount": 38,
         "date": "2025-04-17",
-        "positionAbsolute": 25,
+        "positionAbsolute": 29,
         "included": false
       },
       {
@@ -3808,7 +4040,7 @@
     ]
   },
   {
-    "position": 42,
+    "position": 45,
     "nickname": "SEBPAT",
     "score": 0.25,
     "entriesCount": 1,
@@ -3824,7 +4056,7 @@
     ]
   },
   {
-    "position": 43,
+    "position": 46,
     "nickname": "ADMICH",
     "score": 0.24,
     "entriesCount": 3,
@@ -3856,95 +4088,7 @@
     ]
   },
   {
-    "position": 44,
-    "nickname": "WIDUCHKACPER",
-    "score": 0.215,
-    "entriesCount": 8,
-    "scores": [
-      {
-        "value": 0.04,
-        "betterResultsCount": 24,
-        "allResultsCount": 26,
-        "date": "2026-06-18",
-        "positionAbsolute": 25,
-        "included": true
-      },
-      {
-        "value": 0.36,
-        "betterResultsCount": 16,
-        "allResultsCount": 26,
-        "date": "2026-05-14",
-        "positionAbsolute": 17,
-        "included": true
-      },
-      {
-        "value": 0.68,
-        "betterResultsCount": 8,
-        "allResultsCount": 26,
-        "date": "2026-04-23",
-        "positionAbsolute": 9,
-        "included": true
-      },
-      {
-        "value": 0.04,
-        "betterResultsCount": 24,
-        "allResultsCount": 26,
-        "date": "2025-09-11",
-        "positionAbsolute": 25,
-        "included": true
-      },
-      {
-        "value": 0.2,
-        "betterResultsCount": 20,
-        "allResultsCount": 26,
-        "date": "2025-08-21",
-        "positionAbsolute": 21,
-        "included": true
-      },
-      {
-        "value": 0.12,
-        "betterResultsCount": 22,
-        "allResultsCount": 26,
-        "date": "2025-07-24",
-        "positionAbsolute": 23,
-        "included": true
-      },
-      {
-        "value": 0.04,
-        "betterResultsCount": 24,
-        "allResultsCount": 26,
-        "date": "2025-06-12",
-        "positionAbsolute": 25,
-        "included": true
-      },
-      {
-        "value": 0.24,
-        "betterResultsCount": 19,
-        "allResultsCount": 26,
-        "date": "2025-05-14",
-        "positionAbsolute": 20,
-        "included": true
-      },
-      {
-        "value": 0.2647,
-        "betterResultsCount": 25,
-        "allResultsCount": 35,
-        "date": "2024-10-10",
-        "positionAbsolute": 26,
-        "included": false
-      },
-      {
-        "value": 0.1429,
-        "betterResultsCount": 30,
-        "allResultsCount": 36,
-        "date": "2024-07-11",
-        "positionAbsolute": 31,
-        "included": false
-      }
-    ]
-  },
-  {
-    "position": 45,
+    "position": 47,
     "nickname": "MALEC_KUBA",
     "score": 0.2,
     "entriesCount": 2,
@@ -3968,7 +4112,7 @@
     ]
   },
   {
-    "position": 46,
+    "position": 48,
     "nickname": "SHEEPEK",
     "score": 0.1943,
     "entriesCount": 4,
@@ -4008,41 +4152,9 @@
     ]
   },
   {
-    "position": 47,
-    "nickname": "WIND",
-    "score": 0.1733,
-    "entriesCount": 3,
-    "scores": [
-      {
-        "value": 0.44,
-        "betterResultsCount": 14,
-        "allResultsCount": 26,
-        "date": "2026-09-17",
-        "positionAbsolute": 15,
-        "included": true
-      },
-      {
-        "value": 0.08,
-        "betterResultsCount": 23,
-        "allResultsCount": 26,
-        "date": "2026-08-13",
-        "positionAbsolute": 24,
-        "included": true
-      },
-      {
-        "value": 0,
-        "betterResultsCount": 25,
-        "allResultsCount": 26,
-        "date": "2024-08-22",
-        "positionAbsolute": 26,
-        "included": true
-      }
-    ]
-  },
-  {
-    "position": 48,
+    "position": 49,
     "nickname": "TPBODEK",
-    "score": 0.17,
+    "score": 0.1835,
     "entriesCount": 8,
     "scores": [
       {
@@ -4102,12 +4214,20 @@
         "included": true
       },
       {
+        "value": 0.1081,
+        "betterResultsCount": 33,
+        "allResultsCount": 38,
+        "date": "2025-08-21",
+        "positionAbsolute": 34,
+        "included": true
+      },
+      {
         "value": 0,
         "betterResultsCount": 25,
         "allResultsCount": 26,
         "date": "2025-07-24",
         "positionAbsolute": 26,
-        "included": true
+        "included": false
       },
       {
         "value": 0.12,
@@ -4115,6 +4235,22 @@
         "allResultsCount": 26,
         "date": "2025-06-12",
         "positionAbsolute": 23,
+        "included": false
+      },
+      {
+        "value": 0.2895,
+        "betterResultsCount": 27,
+        "allResultsCount": 39,
+        "date": "2025-05-14",
+        "positionAbsolute": 28,
+        "included": false
+      },
+      {
+        "value": 0.1351,
+        "betterResultsCount": 32,
+        "allResultsCount": 38,
+        "date": "2025-04-17",
+        "positionAbsolute": 33,
         "included": false
       },
       {
@@ -4152,7 +4288,63 @@
     ]
   },
   {
-    "position": 49,
+    "position": 50,
+    "nickname": "WIND",
+    "score": 0.1445,
+    "entriesCount": 6,
+    "scores": [
+      {
+        "value": 0.44,
+        "betterResultsCount": 14,
+        "allResultsCount": 26,
+        "date": "2026-09-17",
+        "positionAbsolute": 15,
+        "included": true
+      },
+      {
+        "value": 0.08,
+        "betterResultsCount": 23,
+        "allResultsCount": 26,
+        "date": "2026-08-13",
+        "positionAbsolute": 24,
+        "included": true
+      },
+      {
+        "value": 0.1351,
+        "betterResultsCount": 32,
+        "allResultsCount": 38,
+        "date": "2025-08-21",
+        "positionAbsolute": 33,
+        "included": true
+      },
+      {
+        "value": 0.1579,
+        "betterResultsCount": 32,
+        "allResultsCount": 39,
+        "date": "2025-05-14",
+        "positionAbsolute": 33,
+        "included": true
+      },
+      {
+        "value": 0.0541,
+        "betterResultsCount": 35,
+        "allResultsCount": 38,
+        "date": "2025-04-17",
+        "positionAbsolute": 36,
+        "included": true
+      },
+      {
+        "value": 0,
+        "betterResultsCount": 25,
+        "allResultsCount": 26,
+        "date": "2024-08-22",
+        "positionAbsolute": 26,
+        "included": true
+      }
+    ]
+  },
+  {
+    "position": 51,
     "nickname": "MARCINBTM",
     "score": 0.1317,
     "entriesCount": 8,
@@ -4238,11 +4430,11 @@
         "included": false
       },
       {
-        "value": 0.4,
-        "betterResultsCount": 15,
-        "allResultsCount": 26,
+        "value": 0.5135,
+        "betterResultsCount": 18,
+        "allResultsCount": 38,
         "date": "2025-08-21",
-        "positionAbsolute": 16,
+        "positionAbsolute": 19,
         "included": false
       },
       {
@@ -4262,19 +4454,19 @@
         "included": false
       },
       {
-        "value": 0.08,
-        "betterResultsCount": 23,
-        "allResultsCount": 26,
+        "value": 0.3158,
+        "betterResultsCount": 26,
+        "allResultsCount": 39,
         "date": "2025-05-14",
-        "positionAbsolute": 24,
+        "positionAbsolute": 27,
         "included": false
       },
       {
-        "value": 0.68,
-        "betterResultsCount": 8,
-        "allResultsCount": 26,
+        "value": 0.7297,
+        "betterResultsCount": 10,
+        "allResultsCount": 38,
         "date": "2025-04-17",
-        "positionAbsolute": 9,
+        "positionAbsolute": 11,
         "included": false
       },
       {
@@ -4312,26 +4504,42 @@
     ]
   },
   {
-    "position": 50,
-    "nickname": "SSSOII",
-    "score": 0.125,
-    "entriesCount": 1,
+    "position": 52,
+    "nickname": "MBOY",
+    "score": 0.0443,
+    "entriesCount": 3,
     "scores": [
       {
-        "value": 0.125,
-        "betterResultsCount": 21,
-        "allResultsCount": 25,
-        "date": "2026-07-16",
-        "positionAbsolute": 22,
+        "value": 0.0541,
+        "betterResultsCount": 35,
+        "allResultsCount": 38,
+        "date": "2025-08-21",
+        "positionAbsolute": 36,
+        "included": true
+      },
+      {
+        "value": 0.0789,
+        "betterResultsCount": 35,
+        "allResultsCount": 39,
+        "date": "2025-05-14",
+        "positionAbsolute": 36,
+        "included": true
+      },
+      {
+        "value": 0,
+        "betterResultsCount": 37,
+        "allResultsCount": 38,
+        "date": "2025-04-17",
+        "positionAbsolute": 38,
         "included": true
       }
     ]
   },
   {
-    "position": 51,
+    "position": 53,
     "nickname": "KAMINSKI PIOTR",
-    "score": 0,
-    "entriesCount": 1,
+    "score": 0.0135,
+    "entriesCount": 2,
     "scores": [
       {
         "value": 0,
@@ -4340,11 +4548,19 @@
         "date": "2026-03-12",
         "positionAbsolute": 26,
         "included": true
+      },
+      {
+        "value": 0.027,
+        "betterResultsCount": 36,
+        "allResultsCount": 38,
+        "date": "2025-04-17",
+        "positionAbsolute": 37,
+        "included": true
       }
     ]
   },
   {
-    "position": 52,
+    "position": 54,
     "nickname": "WISZCZOR MICHAL",
     "score": 0,
     "entriesCount": 1,

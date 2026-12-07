@@ -64,6 +64,17 @@ function normalizeDriverName(rawName: string, mapping: DriversMapping): string {
   return rawName.toUpperCase();
 }
 
+function calculateMedian(scores: TotalResultScore[]): number {
+  if (scores.length === 0) return 0;
+
+  const sorted = scores.map(s => s.value).sort((a, b) => a - b);
+  const mid = Math.floor(sorted.length / 2);
+
+  return sorted.length % 2 === 0
+    ? (sorted[mid - 1] + sorted[mid]) / 2
+    : sorted[mid];
+}
+
 function round4(n: number): number {
   return Math.round(n * 10000) / 10000;
 }
@@ -187,9 +198,7 @@ function main() {
     entry.entriesCount = includedScores.length;
     entry.score =
       includedScores.length > 0
-        ? round4(
-          includedScores.reduce((sum, s) => sum + s.value, 0) / includedScores.length,
-          )
+        ? calculateMedian(includedScores)
         : 0;
   }
 
